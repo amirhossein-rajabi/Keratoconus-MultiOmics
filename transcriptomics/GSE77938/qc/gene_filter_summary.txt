@@ -1,0 +1,36 @@
+genes in count files (shared): 60387
+kept (>=10 counts in >=25 of 50 samples): 24492
+biotype of kept genes:
+
+                    protein_coding                          antisense 
+                             15755                               2329 
+                           lincRNA               processed_pseudogene 
+                              2025                               1656 
+                               TEC                     sense_intronic 
+                               437                                425 
+transcribed_unprocessed_pseudogene               processed_transcript 
+                               343                                286 
+            unprocessed_pseudogene                           misc_RNA 
+                               271                                211 
+  transcribed_processed_pseudogene                             snoRNA 
+                               175                                122 
+                             snRNA                   novel_intergenic 
+                                97                                 93 
+                 sense_overlapping                              miRNA 
+                                83                                 76 
+                unitary_pseudogene                               rRNA 
+                                50                                 11 
+            polymorphic_pseudogene           3prime_overlapping_ncrna 
+                                 9                                  7 
+                           Mt_tRNA                         pseudogene 
+                                 7                                  6 
+                         TR_C_gene                          TR_V_gene 
+                                 4                                  3 
+                   IG_V_pseudogene                        known_ncrna 
+                                 2                                  2 
+                           Mt_rRNA                          IG_C_gene 
+                                 2                                  1 
+                   IG_C_pseudogene                         non_coding 
+                                 1                                  1 
+    transcribed_unitary_pseudogene  translated_unprocessed_pseudogene 
+                                 1                                  1 
