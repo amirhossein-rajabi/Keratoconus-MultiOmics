@@ -1,0 +1,20 @@
+samples: CTRL 7 / KC 19 
+age KC mean 30.5 (17-69) | controls mean 57.4 (25-75) | Wilcoxon p = 0.0042
+sex (M/F) KC 10/9 | controls 3/4 | Fisher p = 1.000
+age overlap of the two groups: 25-69 y; KC patients below the youngest control (25 y): 7 of 19; controls above the oldest KC (69 y): 1 of 7
+filter: 16267 of 26360 genes kept
+coefficients: Intercept, sex_M_vs_F, age10, group_KC_vs_CTRL 
+flagged samples (kept in the primary analysis): LE4C, DN5487, DN5511, KC406 
+
+PRIMARY (age+sex adjusted): tested 16267 | FDR<0.05 5981 (up 3051 / down 2930) | protein-coding 5424
+UNADJUSTED               : FDR<0.05 6945 | in both models 5331 | adjusted only 650 | unadjusted only 1614
+log2FC adjusted vs unadjusted (all 16267 tested genes): Pearson r = 0.942, Spearman rho = 0.932; sign differs for 1541 genes
+(threshold grid: see lfc_threshold_grid.csv)
+selected cutoff t = 2.00 (|log2FC| > 2.00 tested by DESeq2, FDR<0.05) -> 105 protein-coding genes
+selected: 105 genes | up 1 / down 104 | |log2FC| range 2.82-10.16 | baseMean median 831, min 12, <50: 16
+direction concordant with the unadjusted model: 105 of 105 | FDR<0.05 also in the unadjusted model: 105 
+same cutoff in the unadjusted model: 160 genes; overlap with the adjusted selection 101 (Jaccard 0.62)
+overlap with the ARVO unadjusted top-100 list (ranked by shrunken log2FC): 62 of 100
+African American only              n=10 (KC 6 / ctrl 4): same direction & FDR<0.05 for 100 of 105; same direction 102; not testable 3
+age+sex model without flagged      n=22 (KC 18 / ctrl 4): same direction & FDR<0.05 for 97 of 105; same direction 104; not testable 1
+unadjusted model: same direction & FDR<0.05 for 105 of 105 

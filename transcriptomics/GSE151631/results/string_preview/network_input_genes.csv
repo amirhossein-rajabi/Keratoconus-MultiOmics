@@ -1,0 +1,202 @@
+symbol,layer,biotype,string_name,kept,reason
+KISS1,transcriptomic,protein_coding,KISS1,True,
+CXCL8,transcriptomic,protein_coding,CXCL8,True,
+SYT13,transcriptomic,protein_coding,SYT13,True,
+MRGPRX3,transcriptomic,protein_coding,MRGPRX3,True,
+ETNPPL,transcriptomic,protein_coding,ETNPPL,True,
+CSF3,transcriptomic,protein_coding,CSF3,True,
+C11orf96,transcriptomic,protein_coding,C11orf96,True,
+PVALB,transcriptomic,protein_coding,PVALB,True,
+CA3,transcriptomic,protein_coding,CA3,True,
+IL1A,transcriptomic,protein_coding,IL1A,True,
+FRMPD1,transcriptomic,protein_coding,FRMPD1,True,
+PLAUR,transcriptomic,protein_coding,PLAUR,True,
+ADCYAP1R1,transcriptomic,protein_coding,ADCYAP1R1,True,
+HSPA6,transcriptomic,protein_coding,HSPA6,True,
+C2orf72,transcriptomic,protein_coding,C2orf72,True,
+GPHA2,transcriptomic,protein_coding,GPHA2,True,
+RRAD,transcriptomic,protein_coding,RRAD,True,
+FOSL1,transcriptomic,protein_coding,FOSL1,True,
+CXCL2,transcriptomic,protein_coding,CXCL2,True,
+RNF182,transcriptomic,protein_coding,RNF182,True,
+KCNJ4,transcriptomic,protein_coding,KCNJ4,True,
+POU6F2,transcriptomic,protein_coding,POU6F2,True,
+ATF3,transcriptomic,protein_coding,ATF3,True,
+SORCS3,transcriptomic,protein_coding,SORCS3,True,
+ARC,transcriptomic,protein_coding,ARC,True,
+C2CD4B,transcriptomic,protein_coding,C2CD4B,True,
+CA9,transcriptomic,protein_coding,CA9,True,
+LIF,transcriptomic,protein_coding,LIF,True,
+DUSP5,transcriptomic,protein_coding,DUSP5,True,
+GPRC5A,transcriptomic,protein_coding,GPRC5A,True,
+BMP2,transcriptomic,protein_coding,BMP2,True,
+RGS5,transcriptomic,protein_coding,RGS5,True,
+HMOX1,transcriptomic,protein_coding,HMOX1,True,
+PLK5,transcriptomic,protein_coding,PLK5,True,
+RGS4,transcriptomic,protein_coding,RGS4,True,
+CYP1A2,transcriptomic,protein_coding,CYP1A2,True,
+C22orf24,transcriptomic,protein_coding,,False,not recognised by STRING
+AREG,transcriptomic,protein_coding,AREG,True,
+AOC1,transcriptomic,protein_coding,AOC1,True,
+IL11,transcriptomic,protein_coding,IL11,True,
+ZNF165,transcriptomic,protein_coding,ZNF165,True,
+PPP1R15A,transcriptomic,protein_coding,PPP1R15A,True,
+IL1B,transcriptomic,protein_coding,IL1B,True,
+ARL14,transcriptomic,protein_coding,ARL14,True,
+CSRNP1,transcriptomic,protein_coding,CSRNP1,True,
+ATP1B2,transcriptomic,protein_coding,ATP1B2,True,
+EPHB1,transcriptomic,protein_coding,EPHB1,True,
+TNFAIP3,transcriptomic,protein_coding,TNFAIP3,True,
+ADM,transcriptomic,protein_coding,ADM,True,
+ODF3L1,transcriptomic,protein_coding,ODF3L1,True,
+PTGS2,transcriptomic,protein_coding,PTGS2,True,
+CRB2,transcriptomic,protein_coding,CRB2,True,
+HBEGF,transcriptomic,protein_coding,HBEGF,True,
+PDK4,transcriptomic,protein_coding,PDK4,True,
+TNNC1,transcriptomic,protein_coding,TNNC1,True,
+NRIP3,transcriptomic,protein_coding,NRIP3,True,
+USP2,transcriptomic,protein_coding,USP2,True,
+ASGR1,transcriptomic,protein_coding,ASGR1,True,
+CLDN4,transcriptomic,protein_coding,CLDN4,True,
+PHLDA1,transcriptomic,protein_coding,PHLDA1,True,
+SEMA7A,transcriptomic,protein_coding,SEMA7A,True,
+MAFF,transcriptomic,protein_coding,MAFF,True,
+PLK3,transcriptomic,protein_coding,PLK3,True,
+MAP3K8,transcriptomic,protein_coding,MAP3K8,True,
+DYRK3,transcriptomic,protein_coding,DYRK3,True,
+DUSP10,transcriptomic,protein_coding,DUSP10,True,
+SLC20A1,transcriptomic,protein_coding,SLC20A1,True,
+DUSP2,transcriptomic,protein_coding,DUSP2,True,
+NFIL3,transcriptomic,protein_coding,NFIL3,True,
+C17orf96,transcriptomic,protein_coding,EPOP,True,
+MYADM,transcriptomic,protein_coding,MYADM,True,
+GPR3,transcriptomic,protein_coding,GPR3,True,
+MLF1,transcriptomic,protein_coding,MLF1,True,
+HS3ST1,transcriptomic,protein_coding,HS3ST1,True,
+GADD45A,transcriptomic,protein_coding,GADD45A,True,
+TICAM1,transcriptomic,protein_coding,TICAM1,True,
+STX11,transcriptomic,protein_coding,STX11,True,
+PIM1,transcriptomic,protein_coding,PIM1,True,
+PMAIP1,transcriptomic,protein_coding,PMAIP1,True,
+ZC3H12A,transcriptomic,protein_coding,ZC3H12A,True,
+HSPA5,transcriptomic,protein_coding,HSPA5,True,
+TSC22D2,transcriptomic,protein_coding,TSC22D2,True,
+ANGPTL4,transcriptomic,protein_coding,ANGPTL4,True,
+ANXA1,transcriptomic,protein_coding,ANXA1,True,
+SLC25A25,transcriptomic,protein_coding,SLC25A25,True,
+ERRFI1,transcriptomic,protein_coding,ERRFI1,True,
+B3GNT5,transcriptomic,protein_coding,B3GNT5,True,
+CDKN1A,transcriptomic,protein_coding,CDKN1A,True,
+KLF6,transcriptomic,protein_coding,KLF6,True,
+RIPK2,transcriptomic,protein_coding,RIPK2,True,
+ETS2,transcriptomic,protein_coding,ETS2,True,
+TIPARP,transcriptomic,protein_coding,TIPARP,True,
+YOD1,transcriptomic,protein_coding,YOD1,True,
+CLCF1,transcriptomic,protein_coding,CLCF1,True,
+ITPKC,transcriptomic,protein_coding,ITPKC,True,
+MAPK8IP1,transcriptomic,protein_coding,MAPK8IP1,True,
+TRIB1,transcriptomic,protein_coding,TRIB1,True,
+MARCH3,transcriptomic,protein_coding,MARCHF3,True,
+PHLDA2,transcriptomic,protein_coding,PHLDA2,True,
+OVOL1,transcriptomic,protein_coding,OVOL1,True,
+RELT,transcriptomic,protein_coding,RELT,True,
+CCDC85B,transcriptomic,protein_coding,CCDC85B,True,
+PELI1,transcriptomic,protein_coding,PELI1,True,
+SERTAD1,transcriptomic,protein_coding,SERTAD1,True,
+TOB1,transcriptomic,protein_coding,TOB1,True,
+PNPLA2,genomic,protein_coding,PNPLA2,True,
+RPLP2,genomic,protein_coding,RPLP2,True,
+MAP3K19,genomic,protein_coding,MAP3K19,True,
+LINC00970,genomic,antisense,,False,annotated as antisense
+MRPS14,genomic,protein_coding,MRPS14,True,
+ENTR1P2,genomic,,,False,not recognised by STRING
+MIR29B2CHG,genomic,,,False,not recognised by STRING
+LRP1B,genomic,protein_coding,LRP1B,True,
+FNDC3B,genomic,protein_coding,FNDC3B,True,
+FST,genomic,protein_coding,FST,True,
+RPL13AP13,genomic,,,False,not recognised by STRING
+LOX,genomic,protein_coding,LOX,True,
+ZNF474,genomic,protein_coding,ZNF474,True,
+FTH1P5,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+TIAL1P1,genomic,,,False,not recognised by STRING
+COL12A1,genomic,protein_coding,COL12A1,True,
+NDUFAF6,genomic,protein_coding,NDUFAF6,True,
+LINC01235,genomic,lincRNA,,False,annotated as lincRNA
+LINC00583,genomic,lincRNA,,False,annotated as lincRNA
+RPL36P14,genomic,,,False,not recognised by STRING
+RPL36AP35,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+RXRA,genomic,protein_coding,RXRA,True,
+COL5A1,genomic,protein_coding,COL5A1,True,
+LINC02692,genomic,,,False,not recognised by STRING
+LCN12,genomic,protein_coding,LCN12,True,
+RNA5SP318,genomic,rRNA,,False,annotated as rRNA
+SNRPEP8,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+EIF3A,genomic,protein_coding,EIF3A,True,
+PIDD1,genomic,protein_coding,PIDD1,True,
+FAM76B,genomic,protein_coding,FAM76B,True,
+LNCRNA-IUR,genomic,,,False,not recognised by STRING
+GRIN2B,genomic,protein_coding,GRIN2B,True,
+MRPS18CP4,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+GALNT6,genomic,protein_coding,GALNT6,True,
+LINC00598,genomic,lincRNA,,False,annotated as lincRNA
+FOXO1,genomic,protein_coding,FOXO1,True,
+KLF5,genomic,protein_coding,KLF5,True,
+TNFAIP8L3,genomic,protein_coding,TNFAIP8L3,True,
+MIR4713HG,genomic,,,False,not recognised by STRING
+RORA,genomic,protein_coding,RORA,True,
+SMAD3,genomic,protein_coding,SMAD3,True,
+LINC02182,genomic,,,False,not recognised by STRING
+KIF1C-AS1,genomic,,,False,not recognised by STRING
+KIF1C,genomic,protein_coding,KIF1C,True,
+ALDH3A1,genomic,protein_coding,ALDH3A1,True,
+MIR193A,genomic,miRNA,,False,annotated as miRNA
+RAB11FIP4,genomic,protein_coding,RAB11FIP4,True,
+SKAP1,genomic,protein_coding,SKAP1,True,
+COL1A1,genomic,protein_coding,COL1A1,True,
+STK35,genomic,protein_coding,STK35,True,
+RPL7P2,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+Y_RNA,genomic,misc_RNA,RBMY1J,False,annotated as misc_RNA
+LINC01684,genomic,,,False,not recognised by STRING
+LINC01695,genomic,,,False,not recognised by STRING
+COL6A1,genomic,protein_coding,COL6A1,True,
+AIFM3,genomic,protein_coding,AIFM3,True,
+PTGER3,genomic,protein_coding,PTGER3,True,
+EYA1,genomic,protein_coding,EYA1,True,
+XKR9,genomic,protein_coding,XKR9,True,
+ASS1,genomic,protein_coding,ASS1,True,
+CHTF8,genomic,protein_coding,CHTF8,True,
+DERPC,genomic,,DERPC,True,
+NDST3,genomic,protein_coding,NDST3,True,
+LINC02264,genomic,,,False,not recognised by STRING
+SPRY4-AS1,genomic,,,False,not recognised by STRING
+U3,genomic,snoRNA,MPHOSPH10,False,annotated as snoRNA
+ARHGEF37,genomic,protein_coding,ARHGEF37,True,
+MCTP1,genomic,protein_coding,MCTP1,True,
+LINC01876,genomic,,,False,not recognised by STRING
+VWC2,genomic,protein_coding,VWC2,True,
+DDX43P2,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+NUAK1,genomic,protein_coding,NUAK1,True,
+ST13P3,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+PRR20A,genomic,protein_coding,PRR20A,True,
+RN7SKP6,genomic,misc_RNA,,False,annotated as misc_RNA
+C3P1,genomic,transcribed_unprocessed_pseudogene,,False,annotated as transcribed_unprocessed_pseudogene
+RDH8,genomic,protein_coding,RDH8,True,
+PWRN1,genomic,lincRNA,,False,annotated as lincRNA
+MLYCD,genomic,protein_coding,MLYCD,True,
+HSBP1,genomic,protein_coding,HSBP1,True,
+ZNF652-AS1,genomic,,,False,not recognised by STRING
+NGFR,genomic,protein_coding,NGFR,True,
+RNF138P2,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+RNU1-14P,genomic,snRNA,,False,annotated as snRNA
+RPS18P12,genomic,processed_pseudogene,,False,annotated as processed_pseudogene
+HS3ST3B1,genomic,protein_coding,HS3ST3B1,True,
+IRX1,genomic,protein_coding,IRX1,True,
+LINC02063,genomic,,,False,not recognised by STRING
+SH2D6,genomic,protein_coding,SH2D6,True,
+KU-MEL-3,genomic,lincRNA,,False,annotated as lincRNA
+LINC02533,genomic,,,False,not recognised by STRING
+MRPS35,genomic,protein_coding,MRPS35,True,
+LINC02763,genomic,,,False,not recognised by STRING
+TMEM213,genomic,protein_coding,TMEM213,True,
+PSD3,genomic,protein_coding,PSD3,True,
+RET,genomic,protein_coding,RET,True,

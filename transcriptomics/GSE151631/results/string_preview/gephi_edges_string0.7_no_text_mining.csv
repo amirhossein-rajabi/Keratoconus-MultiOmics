@@ -1,0 +1,15 @@
+Source,Target,Weight,edge_type,escore,dscore,ascore,nscore,fscore,pscore
+COL1A1,COL5A1,0.954,genomic-genomic,0.23,0.72,0.795,0.0,0.0,0.091
+COL1A1,COL6A1,0.899,genomic-genomic,0.0,0.4,0.808,0.0,0.0,0.191
+COL5A1,COL6A1,0.74,genomic-genomic,0.23,0.4,0.445,0.0,0.0,0.106
+CXCL2,CXCL8,0.874,transcriptomic-transcriptomic,0.0,0.4,0.794,0.0,0.0,0.062
+CXCL2,IL1B,0.701,transcriptomic-transcriptomic,0.0,0.4,0.522,0.0,0.0,0.0
+CXCL8,IL1B,0.86,transcriptomic-transcriptomic,0.0,0.4,0.776,0.0,0.0,0.0
+CXCL8,PTGS2,0.767,transcriptomic-transcriptomic,0.0,0.0,0.767,0.0,0.0,0.0
+FOXO1,SMAD3,0.931,genomic-genomic,0.317,0.9,0.074,0.0,0.0,0.0
+HSPA5,HSPA6,0.728,transcriptomic-transcriptomic,0.269,0.5,0.303,0.0,0.0,0.059
+IL1A,IL1B,0.996,transcriptomic-transcriptomic,0.0,0.9,0.961,0.0,0.0,0.0
+MRPS14,MRPS35,0.999,genomic-genomic,0.992,0.8,0.514,0.0,0.0,0.0
+MRPS14,RPLP2,0.879,genomic-genomic,0.636,0.0,0.681,0.0,0.0,0.0
+NGFR,RIPK2,0.992,transcriptomic-genomic,0.927,0.9,0.0,0.0,0.0,0.0
+RIPK2,TNFAIP3,0.921,transcriptomic-transcriptomic,0.071,0.9,0.213,0.0,0.0,0.0

@@ -1,0 +1,15 @@
+,value
+string_release,12.0
+string_score_cutoff,0.7
+text_mining,excluded (combined score recomputed from 6 channels)
+reactome_release,98
+string_retrieved_at,2026-12-09T21:16:33+00:00
+n_input,159
+n_nodes,159
+n_connected,18
+n_edges,14
+n_hubs,2
+hub_rule,top 10% of connected nodes by degree (degree >= 3)
+background_universe,8630
+term_size,10-500
+min_overlap,2

@@ -1,0 +1,66 @@
+genomic list: 96 entities; {'GWAS': 95, 'ClinVar': 1} | ClinVar genes: ['RET']
+STRING release: 12.0 | mapped 161 | unmapped 40
+kept for STRING: {'transcriptomic': 104, 'genomic': 55} | dropped genomic entities: 41
+  dropped transcriptomic: ['C22orf24']
+STRING network release: 12.0 | nodes 159 | edges (all channels, >=0.7): 78 | added: [] | unmapped: []
+check of the combination formula against STRING's returned score (all channels): median |diff| 0.0004, max 0.0010
+edges kept after removing text mining: 14 of 78
+edge types: {'transcriptomic-transcriptomic': 7, 'genomic-genomic': 6, 'transcriptomic-genomic': 1}
+connected components (size): [5, 3, 3, 3, 2, 2]
+connected nodes 18 of 159; isolated 141; hub rule: top 10 % = 2 nodes, degree >= 3 -> 2 hubs
+Reactome release: 98 | background genes tested: 16267 | annotated in Reactome: 8630
+universe N = 8630 | terms with 10-500 genes: 1593
+[hubs] query genes 2 -> in background universe 2; terms FDR<0.05: 1
+[network_connected] query genes 18 -> in background universe 18; terms FDR<0.05: 9
+[transcriptomic_top100] query genes 105 -> in background universe 70; terms FDR<0.05: 3
+[genomic_protein_coding] query genes 55 -> in background universe 34; terms FDR<0.05: 6
+
+== hubs (top 8 by p) ==
+                                                                               pathway  term_size  n_query_in_term        p      fdr
+                                                              Interleukin-10 signaling         31                2 1.25e-05 1.99e-02
+                                            Interleukin-4 and Interleukin-13 signaling         85                2 9.59e-05 7.64e-02
+                                                             Signaling by Interleukins        365                2 1.78e-03 9.47e-01
+                                                                OAS antiviral response         10                0 1.00e+00 1.00e+00
+                      mitochondrial fatty acid beta-oxidation of saturated fatty acids         10                0 1.00e+00 1.00e+00
+                                                        Cleavage of the damaged purine         10                0 1.00e+00 1.00e+00
+                                                                          Depurination         10                0 1.00e+00 1.00e+00
+Recognition and association of DNA glycosylase with site containing an affected purine         10                0 1.00e+00 1.00e+00
+
+== network_connected (top 8 by p) ==
+                                                     pathway  term_size  n_query_in_term        p      fdr
+                                    Interleukin-10 signaling         31                5 3.54e-09 5.63e-06
+                                   Signaling by Interleukins        365                8 2.86e-07 2.28e-04
+                  Interleukin-4 and Interleukin-13 signaling         85                5 6.38e-07 3.39e-04
+                                Collagen chain trimerization         39                3 6.64e-05 2.65e-02
+                              Interleukin-1 family signaling        127                4 1.17e-04 3.72e-02
+                                        Collagen degradation         50                3 1.40e-04 3.73e-02
+Assembly of collagen fibrils and other multimeric structures         54                3 1.77e-04 4.02e-02
+                                           ECM proteoglycans         61                3 2.54e-04 4.72e-02
+
+== transcriptomic_top100 (top 8 by p) ==
+                                        pathway  term_size  n_query_in_term        p      fdr
+                       Interleukin-10 signaling         31                7 3.83e-09 6.10e-06
+     Interleukin-4 and Interleukin-13 signaling         85                9 2.26e-08 1.23e-05
+                      Signaling by Interleukins        365               16 2.32e-08 1.23e-05
+IL-6-type cytokine receptor ligand interactions         13                3 1.38e-04 5.49e-02
+                   NGF-stimulated transcription         36                4 1.92e-04 6.12e-02
+                 Interleukin-6 family signaling         19                3 4.51e-04 1.20e-01
+             RAF-independent MAPK1/3 activation         21                3 6.12e-04 1.27e-01
+                     GPCR downstream signalling        363               10 6.37e-04 1.27e-01
+
+== genomic_protein_coding (top 8 by p) ==
+                                                     pathway  term_size  n_query_in_term        p      fdr
+Assembly of collagen fibrils and other multimeric structures         54                5 1.92e-06 3.07e-03
+                                          Collagen formation         81                5 1.45e-05 7.96e-03
+                                Collagen chain trimerization         39                4 1.50e-05 7.96e-03
+                                        Collagen degradation         50                4 4.07e-05 1.62e-02
+                 Collagen biosynthesis and modifying enzymes         62                4 9.53e-05 3.04e-02
+                                          Kidney development         28                3 1.71e-04 4.54e-02
+                     Degradation of the extracellular matrix        108                4 8.06e-04 1.61e-01
+                               Formation of the ureteric bud         11                2 8.10e-04 1.61e-01
+
+HUBS:
+ symbol          layer  degree  betweenness pathway_source     significant_pathways
+ CXCL8 transcriptomic       3       0.0221           hubs Interleukin-10 signaling
+  IL1B transcriptomic       3       0.0221           hubs Interleukin-10 signaling
+{'string_release': '12.0', 'string_score_cutoff': 0.7, 'text_mining': 'excluded (combined score recomputed from 6 channels)', 'reactome_release': '98', 'string_retrieved_at': '2026-12-09T21:16:33+00:00', 'n_input': 159, 'n_nodes': 159, 'n_connected': 18, 'n_edges': 14, 'n_hubs': 2, 'hub_rule': 'top 10% of connected nodes by degree (degree >= 3)', 'background_universe': 8630, 'term_size': '10-500', 'min_overlap': 2}

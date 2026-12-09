@@ -1,0 +1,3 @@
+symbol,string_name,layer,degree,hub,betweenness,pathway_source,significant_pathways,n_partners,top_partners
+CXCL8,CXCL8,transcriptomic,3,True,0.0221,hubs,Interleukin-10 signaling,3,"CXCL2, IL1B, PTGS2"
+IL1B,IL1B,transcriptomic,3,True,0.0221,hubs,Interleukin-10 signaling,3,"CXCL2, CXCL8, IL1A"
