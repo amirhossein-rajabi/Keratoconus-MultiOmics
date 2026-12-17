@@ -1,0 +1,649 @@
+targets 2582 | genomic protein-coding 56 | shared by both layers 8
+layer statistics: {'n_transcriptomic': 2582, 'n_genomic': 56, 'n_genomic_tested': 47, 'n_genomic_fdr05': 15, 'n_genomic_fdr05_up': 6, 'n_genomic_fdr05_down': 9, 'background_tested_protein_coding': 14361, 'background_fdr05': 5413, 'genomic_fdr05_fisher_p': np.float64(0.4542), 'genomic_fdr05_odds_ratio': np.float64(0.7742), 'shared_genes': 8, 'expected_shared': 8.4502, 'shared_hypergeom_p': 0.6273}
+STRING release: 12.5 | mapped 2597 of 2630 | unmapped: ['SLC60A1', 'BLTP2', 'SACK1B', 'HAPSTR1', 'LDAF1', 'PRMT2IP', 'FHIP1B', 'SACK1F', 'SACK1C', 'SLC38A12', 'BLTP3B', 'MIMS1', 'EEIG2', 'FERRY3', 'FHIP1A', 'GARIN1A', 'MATCAP2', 'HDIP1', 'CYB5R5', 'ODAD3', 'KRABD2', 'CFAP144', 'CIMAP3', 'SPACDR', 'CFAP96', 'ASPNAT', 'CIMAP1C', 'SPATA31H1', 'DYNLT4', 'CIMAP2', 'DNAI7', 'CFAP210', 'SPATA31G1']
+edges returned at all-channel score >= 0.40: 23264 | retrieved 2026-12-15 18:13 UTC
+combination formula vs STRING's returned score: median |diff| 0.0004, max 0.0010
+
+[primary_0.40] {"analysis": "primary_0.40", "score_cutoff": 0.4, "input_genes": 2630, "recognised_by_string": 2597, "edges_all_channels": 23264, "edges_without_text_mining": 11792, "connected_nodes": 2227, "isolated_nodes": 370, "n_components": 10, "largest_component": 2208, "density_connected": 0.0048, "louvain_modularity": 0.535, "n_modules": 30, "modules_ge4": 21, "hub_rule_degree_cut": 24, "n_hubs": 137, "n_top10_degree": 232, "n_top10_betweenness": 223, "n_top10_closeness": 224, "edges_transcriptomic_transcriptomic": 11147, "edges_genomic_genomic": 20, "edges_cross_layer": 625, "cross_layer_expected": 497.32, "cross_layer_perm_p_excess": 0.1324, "cross_layer_perm_p_depletion": 0.8686}
+
+[sensitivity_0.70] {"analysis": "sensitivity_0.70", "score_cutoff": 0.7, "input_genes": 2630, "recognised_by_string": 2597, "edges_all_channels": 5336, "edges_without_text_mining": 3225, "connected_nodes": 1488, "isolated_nodes": 1109, "n_components": 91, "largest_component": 1257, "density_connected": 0.0029, "louvain_modularity": 0.774, "n_modules": 117, "modules_ge4": 38, "hub_rule_degree_cut": 9, "n_hubs": 66, "n_top10_degree": 175, "n_top10_betweenness": 149, "n_top10_closeness": 149, "edges_transcriptomic_transcriptomic": 3045, "edges_genomic_genomic": 8, "edges_cross_layer": 172, "cross_layer_expected": 135.67, "cross_layer_perm_p_excess": 0.1358, "cross_layer_perm_p_depletion": 0.8694}
+
+hubs (0.40):   symbol          layer  degree  betweenness module  log2FC_A  log2FC_B same_direction_in_B
+    AGO2 transcriptomic     269      0.10455     M5 -3.208066 -0.159015                True
+     UBC transcriptomic     228      0.04517     M2 -2.132323 -0.221827                True
+     UBB transcriptomic     193      0.02596     M2 -1.422055 -0.077269                True
+   UBE2H transcriptomic     177      0.04633     M1 -1.709489 -0.344094                True
+  DDX39A transcriptomic     168      0.06649     M5 -1.768236 -0.472377                True
+    BRD4 transcriptomic     161      0.02664    M16 -1.125699 -0.161284                True
+     CIT transcriptomic     147      0.02994     M1  1.015749 -0.104059               False
+HSP90AA1 transcriptomic     126      0.02244     M7 -1.558314  0.015088               False
+   NR2C2 transcriptomic     125      0.01997     M1  1.304136  0.442517                True
+  TIPARP transcriptomic     120      0.02205     M1 -3.439162 -0.373315                True
+    RELA transcriptomic     119      0.01638    M12 -1.519761 -0.188476                True
+    ACTB transcriptomic     115      0.02058     M1 -1.251727 -0.912387                True
+  PIK3R1 transcriptomic     108      0.01692     M3  1.380595 -0.465482               False
+    NPM1 transcriptomic     108      0.01431     M1 -1.027931 -0.476774                True
+HSP90AB1 transcriptomic     101      0.01411     M7 -1.361403 -0.122164                True
+   HSPA5 transcriptomic      94      0.01611     M7 -3.619318 -0.609632                True
+     MYC transcriptomic      89      0.01090     M4 -2.388418 -1.078494                True
+  HSPA1B transcriptomic      89      0.01285     M7 -2.244614  0.149492               False
+  H2BC21 transcriptomic      86      0.00726     M2 -1.697212 -0.358699                True
+  PPP2CA transcriptomic      86      0.01403     M2 -1.088660 -0.087279                True
+  SQSTM1 transcriptomic      81      0.01262    M10 -1.524828 -0.058934                True
+    SRGN transcriptomic      81      0.01706     M1 -1.790405 -5.159369                True
+    CAV1 transcriptomic      78      0.01315     M3 -2.350040 -0.988067                True
+   H2BC5 transcriptomic      75      0.00447     M2 -2.395639 -0.000085                True
+    CDK9 transcriptomic      74      0.00978    M16 -1.005027  0.049794               False
+  UBE2D1 transcriptomic      74      0.00518     M2 -1.362749 -0.122782                True
+    MIDN transcriptomic      72      0.00769     M1 -1.547202 -0.554519                True
+   NUPR1 transcriptomic      70      0.00689     M1 -2.122543 -0.852605                True
+   GNAI1 transcriptomic      70      0.01274     M6 -1.461623  0.274783               False
+   H2BC4 transcriptomic      70      0.00364     M2 -2.199089 -0.213798                True
+  H2AC20 transcriptomic      70      0.00433     M2 -2.834978 -0.300361                True
+   SMAD3        genomic      69      0.01030     M4 -0.646618  0.267307                 NaN
+    RYBP transcriptomic      67      0.01001     M2 -1.502641 -0.159202                True
+  TUBA1A transcriptomic      67      0.00827    M15 -1.957352 -1.654116                True
+   ERBB2 transcriptomic      66      0.00862     M3  1.201812  0.434626                True
+    RXRA           both      66      0.00931    M16  1.730426  0.449230                True
+  NFKBIA transcriptomic      65      0.00521    M12 -2.687026 -0.365628                True
+   FOXA1 transcriptomic      61      0.00820     M1 -4.286762 -0.884633                True
+   HDAC5 transcriptomic      56      0.00508     M4 -1.145256  0.175821               False
+    CDK2 transcriptomic      56      0.00482     M2 -1.413302 -0.481742                True
+    H2AJ transcriptomic      56      0.00243     M2 -1.513208 -0.858571                True
+   HSPD1 transcriptomic      56      0.00754     M7 -1.476126  0.107399               False
+  PSMD12 transcriptomic      55      0.00497    M12 -1.109550 -0.154403                True
+    BAG3 transcriptomic      55      0.01243     M7 -1.770895 -0.453900                True
+  UBE2D3 transcriptomic      55      0.00222     M2 -1.296408 -0.093941                True
+   HERC2 transcriptomic      54      0.00572     M2  1.384702  0.300855                True
+    TPT1 transcriptomic      53      0.00469     M1 -1.108914 -0.703062                True
+    GNG4 transcriptomic      53      0.00755     M6 -3.316268 -0.809671                True
+     TNF transcriptomic      53      0.00501    M12 -2.834421       NaN                 NaN
+  POU5F1 transcriptomic      53      0.00728     M4 -2.345281 -0.124803                True
+   YWHAH transcriptomic      52      0.00787     M4 -1.459423 -0.686806                True
+  GTPBP4 transcriptomic      51      0.00281     M1 -1.172679 -0.038981                True
+    RAC2 transcriptomic      49      0.00646     M3  2.607708 -4.427761               False
+   DDX24 transcriptomic      48      0.00391     M1 -1.044066  0.002942               False
+     ATM transcriptomic      48      0.00328     M2  1.007183  0.060809                True
+     SYK transcriptomic      47      0.00457     M3  1.229827  0.347778                True
+  RPS15A transcriptomic      47      0.00219     M1 -1.037935 -0.632113                True
+ HSP90B1 transcriptomic      47      0.00470     M7 -1.608927 -0.724821                True
+ PPP2R2A transcriptomic      46      0.00451     M2 -1.428254 -0.253029                True
+     TES transcriptomic      45      0.00484     M1 -1.510121 -0.467324                True
+   CEBPB transcriptomic      45      0.00318    M16 -2.551431 -1.707571                True
+  DNAJA1 transcriptomic      44      0.00208     M7 -2.444518 -0.319271                True
+  CDKN1A transcriptomic      43      0.00311     M4 -3.557696 -1.767001                True
+   RPL24 transcriptomic      43      0.00208     M1 -1.031220 -0.315093                True
+   EPHA2 transcriptomic      43      0.00256     M3 -2.041713 -0.358128                True
+    RIN3 transcriptomic      42      0.00518     M7  1.073390 -1.642953               False
+    CDK7 transcriptomic      42      0.00205    M16 -2.053516 -0.127264                True
+     ATR transcriptomic      42      0.00541     M2  1.094953  0.076652                True
+   RPL34 transcriptomic      42      0.00179     M1 -1.070330 -0.413819                True
+  NEDD4L transcriptomic      42      0.00640     M4 -2.558117  0.492361               False
+     FAU transcriptomic      42      0.00422     M1 -1.288853 -0.236288                True
+   LMNB1 transcriptomic      42      0.00370     M3  1.119973 -0.162832               False
+    RLIM transcriptomic      41      0.00280     M2 -1.189030 -0.181948                True
+  EIF4A3 transcriptomic      40      0.00195     M1 -1.235131 -0.195081                True
+MAP1LC3B transcriptomic      40      0.00444    M10 -1.515787 -0.087689                True
+     MET transcriptomic      40      0.00378     M3 -1.425747  0.081824               False
+     SFN transcriptomic      40      0.00326     M4 -2.541956 -1.234267                True
+     GAN transcriptomic      39      0.00591    M10 -1.095800  0.634607               False
+   ERBB3 transcriptomic      39      0.00321     M3  1.133191  0.409629                True
+    ILF2 transcriptomic      38      0.00286     M1 -1.163037 -0.206370                True
+  DNAJB1 transcriptomic      38      0.00332     M7 -2.744794 -0.333917                True
+   WWTR1 transcriptomic      38      0.00203     M4 -1.027352 -0.265126                True
+    MTOR transcriptomic      38      0.00365     M3  1.018091  0.124527                True
+    H1-2 transcriptomic      38      0.00301     M1 -3.120134 -0.682119                True
+   NOLC1 transcriptomic      38      0.00285     M1 -1.137155  0.077645               False
+ TNFAIP3 transcriptomic      37      0.00201     M2 -4.857587 -1.694797                True
+  GTF2F2 transcriptomic      37      0.00222    M16 -1.352504 -0.179671                True
+   GNA13 transcriptomic      37      0.00612     M6 -1.367640 -0.099556                True
+   BRCA2 transcriptomic      37      0.00214     M2  1.188505 -0.509026               False
+    MAVS transcriptomic      37      0.00300    M10  1.501790  0.105408                True
+  SMURF2 transcriptomic      36      0.00234     M2 -1.266309 -0.165355                True
+   ITGA5 transcriptomic      36      0.00366     M9 -3.131077 -2.788712                True
+    AGO3 transcriptomic      36      0.00208     M2 -1.497421  0.119409               False
+   APBB1 transcriptomic      36      0.00813    M11 -1.405199 -1.069346                True
+    KRT8 transcriptomic      35      0.00472    M20 -2.570193  0.031909               False
+   FOXO1        genomic      35      0.00242     M4  0.131717  0.195337                 NaN
+  FBXO32 transcriptomic      35      0.00398     M4 -1.317795 -0.030076                True
+   SF3B4 transcriptomic      35      0.00262     M1 -1.121827 -0.552700                True
+     HCK transcriptomic      35      0.00441     M3  2.421021 -4.848206               False
+  TUBB2B transcriptomic      34      0.00191    M15 -3.010706 -1.263955                True
+    FGF2 transcriptomic      34      0.00586     M3 -2.714330 -0.467616                True
+    CBX4 transcriptomic      34      0.00209     M2 -1.009401 -0.052102                True
+    LMNA transcriptomic      33      0.00256     M1 -2.154652 -0.270432                True
+     EZR transcriptomic      33      0.00426     M1 -1.685074  0.046381               False
+    CFTR transcriptomic      33      0.00421     M7  1.303633  0.868710                True
+    IRS1 transcriptomic      33      0.00203     M3 -4.135741 -3.317035                True
+   VDAC2 transcriptomic      33      0.00210     M1 -1.332834 -0.182720                True
+SERPINH1 transcriptomic      32      0.00295     M9 -1.092064 -1.443404                True
+   ANXA1 transcriptomic      31      0.00599     M1 -3.601777 -1.144359                True
+   HSPH1 transcriptomic      31      0.00250     M7 -2.481275 -0.262575                True
+   EIF3A        genomic      31      0.00350     M1 -0.330384 -0.115335                 NaN
+     CAD transcriptomic      31      0.00420     M1  1.349842 -0.028673               False
+  CAMK2D transcriptomic      31      0.00330    M11 -1.323972 -0.926894                True
+    RHOB transcriptomic      31      0.00275     M3 -1.601467 -0.202034                True
+    MCL1 transcriptomic      31      0.00262     M4 -2.062361 -0.628094                True
+   ARIH1 transcriptomic      31      0.00485     M2 -1.162718 -0.072765                True
+   TUBB3 transcriptomic      30      0.00190    M15 -1.967311 -1.874853                True
+    NGFR        genomic      30      0.00197     M3 -0.192268  1.270244                 NaN
+   FGFR3 transcriptomic      29      0.00204     M3  1.311120  0.984034                True
+   FSCN1 transcriptomic      29      0.00183     M1 -2.222732 -1.749078                True
+     EMD transcriptomic      29      0.00286     M1 -1.317913 -0.227217                True
+   CCNE1 transcriptomic      29      0.00199     M2 -1.011862  0.399026               False
+   SMAD7 transcriptomic      28      0.00219     M4 -2.230709 -2.275671                True
+    EGR2 transcriptomic      28      0.00340     M4 -3.258802 -1.061862                True
+     NSF transcriptomic      28      0.00318     M1  1.123020  0.230012                True
+   COPS2 transcriptomic      28      0.00178     M7 -1.277872 -0.230427                True
+  NOTCH3 transcriptomic      28      0.00516     M2  1.886668  0.305540                True
+   FKBP5 transcriptomic      28      0.00176     M7 -1.406754 -0.280755                True
+   TGFB1 transcriptomic      27      0.00540     M9 -2.203467 -1.594390                True
+     RET        genomic      27      0.00228     M3  1.687044 -1.203172                 NaN
+   P4HA1 transcriptomic      26      0.00222     M9 -1.569824 -0.826767                True
+    ESR2 transcriptomic      26      0.00203     M7 -1.345303  0.368320               False
+  MAP2K3 transcriptomic      26      0.00182     M4 -2.136785 -0.045390                True
+   EFNA1 transcriptomic      25      0.00193     M3 -1.357096 -0.144939                True
+     PLG transcriptomic      25      0.00311     M9  1.281964  0.928716                True
+   ACACA transcriptomic      24      0.00236     M2  1.208776  0.169418                True
+    VAPB transcriptomic      24      0.00254     M5  1.474527  0.403867                True
+hubs (0.70): ['UBC', 'RELA', 'UBB', 'HSP90AA1', 'ACTB', 'HSP90AB1', 'BRD4', 'PIK3R1', 'SQSTM1', 'NPM1', 'PPP2CA', 'ERBB2', 'SMAD3', 'HSPA5', 'HSPA1B', 'MYC', 'CDK2', 'TUBA1A', 'UBE2D1', 'RAC2', 'RPL34', 'RPS15A', 'HSPA1L', 'H2BC21', 'MTOR', 'HSP90B1', 'YWHAH', 'PPP2R2A', 'CEBPB', 'AGO2', 'FOXO1', 'H2BC4', 'NFKBIA', 'PIK3CG', 'TNF', 'MAPK13', 'LAT', 'ATF4', 'IFIH1', 'CDK9', 'HSPD1', 'IRS1', 'PTMA', 'CDKN1A', 'SF3A2', 'NEDD4L', 'CAV1', 'PIP5K1A', 'MAP1LC3A', 'PRKAA2', 'EZR', 'ARIH1', 'JUNB', 'CYLD', 'CALML5', 'PIP5K1B', 'BRAF', 'BAG3', 'TMOD1', 'SIAH1', 'CXCL8', 'SMURF2', 'BMAL1', 'NOTCH3', 'ATM', 'H1-2'] | hubs shared with 0.40: ['ACTB', 'AGO2', 'ARIH1', 'ATM', 'BAG3', 'BRD4', 'CAV1', 'CDK2', 'CDK9', 'CDKN1A', 'CEBPB', 'ERBB2', 'EZR', 'FOXO1', 'H1-2', 'H2BC21', 'H2BC4', 'HSP90AA1', 'HSP90AB1', 'HSP90B1', 'HSPA1B', 'HSPA5', 'HSPD1', 'IRS1', 'MTOR', 'MYC', 'NEDD4L', 'NFKBIA', 'NOTCH3', 'NPM1', 'PIK3R1', 'PPP2CA', 'PPP2R2A', 'RAC2', 'RELA', 'RPL34', 'RPS15A', 'SMAD3', 'SMURF2', 'SQSTM1', 'TNF', 'TUBA1A', 'UBB', 'UBC', 'UBE2D1', 'YWHAH']
+
+VALIDATION in GSE77938 (direction of change versus GSE151631):
+                                                     n_tested_in_B  n_same_direction  pct_same_direction  binom_p_vs_50pct  n_same_direction_FDR05_in_B
+transcriptomic hubs                                         131.0             107.0                81.7      1.047402e-13                         70.0
+hubs, top 10% in degree only                                223.0             169.0                75.8      5.485356e-15                        112.0
+all transcriptomic-layer genes                             2490.0            1743.0                70.0      6.381374e-91                       1194.0
+other genes tested in GSE151631 (not in the layer)        11531.0            6646.0                57.6      1.331553e-60                       3768.0
+genes with FDR < 0.05 in GSE151631, |log2FC| <= 1          2824.0            1882.0                66.6      3.521079e-71                       1054.0
+
+Reactome 98 | protein-coding genes annotated: 11294 of 19300 | pathways: 2840
+GO BP: 13680 terms | GOA release 2026-01-05 | ontology releases/2026-07-26 | protein-coding genes annotated: 16760
+
+                query  library  query_genes  query_in_annotated_background  background_genes  terms_tested  terms_fdr05  terms_fdr05_ge3genes  term_groups
+       genomic_layer Reactome           56                             38             11294           278           26                    11            3
+       genomic_layer    GO_BP           56                             49             16760           967            2                     2            2
+transcriptomic_layer Reactome         2582                           1537              8874          1542           13                    13            8
+transcriptomic_layer    GO_BP         2582                           2313             12930          4755          204                   204          106
+   core_network_0.40 Reactome         2227                           1491             11294          1641           44                    44           16
+   core_network_0.40    GO_BP         2227                           2070             16760          5129          345                   345          180
+           hubs_0.40 Reactome          137                            129             11294          1201          656                   563          121
+           hubs_0.40    GO_BP          137                            136             16760          2827          592                   520          211
+           module_M1 Reactome          284                            153             11294           495           53                    53           20
+           module_M1    GO_BP          284                            257             16760          2068           27                    27           15
+           module_M2 Reactome          236                            165             11294           766          346                   311           59
+           module_M2    GO_BP          236                            217             16760          1982          103                   103           44
+           module_M3 Reactome          222                            161             11294           505          167                   155           58
+           module_M3    GO_BP          222                            211             16760          2384          400                   385          160
+           module_M4 Reactome          191                            130             11294           412          104                    88           38
+           module_M4    GO_BP          191                            182             16760          2038          272                   258          115
+           module_M5 Reactome          127                             47             11294           182            8                     6            1
+           module_M5    GO_BP          127                            114             16760          1060           21                    21            4
+           module_M6 Reactome          120                            109             11294           269           51                    48           22
+           module_M6    GO_BP          120                            118             16760          1848          327                   265           85
+           module_M7 Reactome          113                             72             11294           281           21                    18            9
+           module_M7    GO_BP          113                            105             16760          1304           58                    53           23
+           module_M8 Reactome          105                             83             11294           149           45                    35           20
+           module_M8    GO_BP          105                             98             16760           905          188                   161           39
+           module_M9 Reactome          101                             74             11294           207           75                    58           21
+           module_M9    GO_BP          101                             90             16760          1431          194                   161           43
+          module_M10 Reactome           84                             46             11294           119           17                    11            4
+          module_M10    GO_BP           84                             76             16760           891           69                    60           15
+          module_M11 Reactome           84                             59             11294           148           71                    44           14
+          module_M11    GO_BP           84                             77             16760          1036          185                   145           33
+          module_M12 Reactome           75                             59             11294           320           85                    70           19
+          module_M12    GO_BP           75                             69             16760          1582          534                   398           96
+          module_M13 Reactome           69                             54             11294             9            3                     3            1
+          module_M13    GO_BP           69                             68             16760           152            0                     0            0
+          module_M14 Reactome           67                             52             11294            83           24                    15            6
+          module_M14    GO_BP           67                             62             16760          1008           64                    51           14
+          module_M15 Reactome           65                             27             11294           117           90                    86            6
+          module_M15    GO_BP           65                             60             16760           520          143                   111           22
+          module_M16 Reactome           58                             45             11294           207           63                    46           11
+          module_M16    GO_BP           58                             53             16760           755           44                    38           10
+          module_M17 Reactome           51                             39             11294           100           21                     7            3
+          module_M17    GO_BP           51                             50             16760           680           63                    50           15
+          module_M18 Reactome           49                             33             11294            86           22                    17            7
+          module_M18    GO_BP           49                             48             16760           866          173                   145           30
+          module_M19 Reactome           47                             38             11294            50           30                    25            6
+          module_M19    GO_BP           47                             45             16760           188           56                    26            8
+          module_M20 Reactome           36                             22             11294            30            9                     9            3
+          module_M20    GO_BP           36                             31             16760           344           49                    40            9
+          module_M21 Reactome           24                             15             11294            43           28                    11            5
+          module_M21    GO_BP           24                             23             16760           464           44                    18            9
+
+== genomic_layer | Reactome (collapsed groups; top 6) ==
+                                                          term  term_size  query_in_term      fdr  terms_in_group
+ Assembly of collagen fibrils and other multimeric structures         61              5 4.73e-04               9
+                                           Kidney development         46              3 2.24e-02               1
+Transcriptional regulation of white adipocyte differentiation         84              3 4.61e-02               1
+
+== genomic_layer | GO_BP (collapsed groups; top 6) ==
+                                            term  term_size  query_in_term      fdr  terms_in_group
+negative regulation of fat cell differentiation         45              4 8.51e-03               1
+                   collagen fibril organization         59              4 1.26e-02               1
+
+== transcriptomic_layer | Reactome (collapsed groups; top 6) ==
+                                       term  term_size  query_in_term      fdr  terms_in_group
+      Class A/1 (Rhodopsin-like receptors)        132             47 4.59e-04               3
+Interleukin-4 and Interleukin-13 signaling         85             32 2.31e-03               1
+                 Signaling by Interleukins        364             95 3.56e-03               1
+            HSF1-dependent transactivation         35             17 5.19e-03               3
+              NGF-stimulated transcription         36             17 7.08e-03               2
+                  Interleukin-10 signaling         31             15 1.13e-02               1
+
+== transcriptomic_layer | GO_BP (collapsed groups; top 6) ==
+                                                 term  term_size  query_in_term      fdr  terms_in_group
+negative regulation of cell population proliferation        462            136 1.99e-06               1
+                               response to bacterium        340            106 2.81e-06               3
+                               inflammatory response        282             91 4.22e-06               1
+                   positive regulation of locomotion        475            129 2.08e-04               3
+            positive regulation of apoptotic process        383            108 2.08e-04               2
+   cellular response to molecule of bacterial origin        140             49 4.23e-04               3
+
+== core_network_0.40 | Reactome (collapsed groups; top 6) ==
+                                                        term  term_size  query_in_term      fdr  terms_in_group
+                                  Signaling by Interleukins        443             97 2.69e-04               1
+                             HSF1-dependent transactivation         38             18 2.69e-04               4
+Nuclear Events (kinase and transcription factor activation)         61             23 6.78e-04               4
+                 Interleukin-4 and Interleukin-13 signaling        108             33 7.69e-04               1
+                      Toll Like Receptor 10 (TLR10) Cascade         96             28 4.75e-03              17
+ Transcriptional activity of SMAD2/SMAD3:SMAD4 heterotrimer         51             17 1.48e-02               3
+
+== core_network_0.40 | GO_BP (collapsed groups; top 6) ==
+                                         term  term_size  query_in_term      fdr  terms_in_group
+positive regulation of programmed cell death        469            110 2.90e-08               2
+                   response to oxygen levels        280             70 6.73e-06               6
+    response to molecule of bacterial origin        280             68 2.34e-05               5
+                       inflammatory response        403             88 3.11e-05               1
+      regulation of fat cell differentiation        109             34 8.55e-05               2
+ regulation of epithelial cell proliferation        261             62 9.37e-05               2
+
+== hubs_0.40 | Reactome (collapsed groups; top 6) ==
+                                                                             term  term_size  query_in_term      fdr  terms_in_group
+Diseases of signal transduction by growth factor receptors and second messengers        453             31 3.73e-13               4
+                                                             Cellular Senescence        164             19 1.64e-11               5
+                                                          ESR-mediated signaling        189             19 1.48e-10               3
+                      Transcriptional activity of SMAD2/SMAD3:SMAD4 heterotrimer         51             11 2.72e-09               7
+                                                       Signaling by Interleukins        443             25 3.84e-09               1
+                                                Cellular response to heat stress        101             13 9.82e-09               5
+
+== hubs_0.40 | GO_BP (collapsed groups; top 6) ==
+                                         term  term_size  query_in_term      fdr  terms_in_group
+     regulation of protein catabolic process        397             22 2.97e-09               3
+ positive regulation of protein localization        448             22 1.62e-08               2
+                       protein stabilization        226             16 4.14e-08               2
+                 apoptotic signaling pathway        244             16 9.74e-08               2
+positive regulation of programmed cell death        469             21 1.10e-07               2
+           regulation of miRNA transcription         75             10 2.17e-07               6
+
+== module_M1 | Reactome (collapsed groups; top 6) ==
+                                                          term  term_size  query_in_term      fdr  terms_in_group
+              Processing of Capped Intron-Containing Pre-mRNA        293             21 1.93e-07               4
+                       Reversible hydration of carbon dioxide         12              5 7.76e-05               1
+                                         mRNA Polyadenylation        127             10 6.90e-04               1
+                                         Basigin interactions         25              5 1.29e-03               3
+Major pathway of rRNA processing in the nucleolus and cytosol        182             11 2.23e-03              16
+                          Formation of the cornified envelope        129              9 2.81e-03               2
+
+== module_M1 | GO_BP (collapsed groups; top 6) ==
+                                                     term  term_size  query_in_term      fdr  terms_in_group
+                    ribonucleoprotein complex biogenesis        440             30 1.58e-08               2
+                              regulation of RNA splicing        190             18 8.46e-07               3
+                    regulation of mRNA metabolic process        333             20 1.15e-04               1
+                                            RNA splicing        306             18 4.20e-04               6
+                        protein-RNA complex organization        226             15 5.74e-04               2
+regulation of alternative mRNA splicing, via spliceosome         69              8 1.41e-03               1
+
+== module_M2 | Reactome (collapsed groups; top 6) ==
+                                                        term  term_size  query_in_term      fdr  terms_in_group
+                                                 DNA Repair        346             28 8.43e-11               4
+                                         Signaling by NOTCH        199             20 3.64e-09               3
+                                        Cellular Senescence        164             18 4.87e-09               6
+Antigen processing: Ubiquitination & Proteasome degradation        295             22 3.78e-08               2
+                                     Protein ubiquitination         76             12 9.57e-08               3
+                                     Fanconi Anemia Pathway         38              9 2.35e-07               1
+
+== module_M2 | GO_BP (collapsed groups; top 6) ==
+                                term  term_size  query_in_term      fdr  terms_in_group
+         double-strand break repair        215             19 8.42e-08               5
+      interstrand cross-link repair         41             10 8.42e-08               1
+         protein polyubiquitination        255             20 8.60e-08               3
+mitotic cell cycle phase transition        120             12 1.43e-05               5
+   regulation of mitotic cell cycle        460             22 3.22e-05               3
+regulation of DNA metabolic process        477             21 1.64e-04               3
+
+== module_M3 | Reactome (collapsed groups; top 6) ==
+                                              term  term_size  query_in_term      fdr  terms_in_group
+                                 RHO GTPase cycle        449             45 1.54e-23               2
+Constitutive Signaling by Aberrant PI3K in Cancer         86             16 9.43e-12              10
+                                RAC2 GTPase cycle         88             15 1.38e-10               3
+                                RHOF GTPase cycle         42             10 1.46e-08               1
+                                RHOA GTPase cycle        149             16 1.66e-08               2
+                Growth hormone receptor signaling         24              8 3.99e-08               2
+
+== module_M3 | GO_BP (collapsed groups; top 6) ==
+                                                                                      term  term_size  query_in_term      fdr  terms_in_group
+                          cell surface receptor protein tyrosine kinase signaling pathway        377             47 4.74e-30               1
+                                                small GTPase-mediated signal transduction        258             21 1.05e-08               1
+                                                      regulation of lymphocyte activation        445             27 1.05e-08               9
+                                                                     leukocyte activation        495             28 1.67e-08               4
+                                                             lymphocyte mediated immunity        124             15 2.18e-08               5
+positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction        184             17 5.87e-08               2
+
+== module_M4 | Reactome (collapsed groups; top 6) ==
+                                                                              term  term_size  query_in_term      fdr  terms_in_group
+                      Nuclear Events (kinase and transcription factor activation)         61             21 1.23e-23               4
+Phosphorylated BMAL1:CLOCK (ARNTL:CLOCK) activates expression of core clock genes         22              9 9.69e-11               4
+                                               RAF-independent MAPK1/3 activation         23              8 7.22e-09               5
+                                                      FOXO-mediated transcription         66             11 1.00e-08               1
+                           SMAD2/SMAD3:SMAD4 heterotrimer regulates transcription         36              9 1.00e-08               5
+                                                  Activation of BH3-only proteins         30              8 4.03e-08               5
+
+== module_M4 | GO_BP (collapsed groups; top 6) ==
+                                     term  term_size  query_in_term      fdr  terms_in_group
+                        circadian rhythm        131             16 1.83e-09               4
+       regulation of miRNA transcription         75             12 2.74e-08               4
+     negative regulation of MAPK cascade        148             15 3.99e-08               3
+  regulation of fat cell differentiation        109             13 6.08e-08               1
+               response to growth factor        437             23 1.17e-07               2
+positive regulation of apoptotic process        446             23 1.52e-07               2
+
+== module_M5 | Reactome (collapsed groups; top 6) ==
+                                         term  term_size  query_in_term      fdr  terms_in_group
+Acetylcholine Neurotransmitter Release Cycle         17              3 3.20e-03               6
+
+== module_M5 | GO_BP (collapsed groups; top 6) ==
+                       term  term_size  query_in_term      fdr  terms_in_group
+    phospholipid transport        102              7 2.76e-03               5
+neurotransmitter secretion         73              6 2.76e-03              14
+  regulation of exocytosis        173              8 3.61e-03               1
+    SNARE complex assembly         13              3 6.94e-03               1
+
+== module_M6 | Reactome (collapsed groups; top 6) ==
+                             term  term_size  query_in_term      fdr  terms_in_group
+             GPCR ligand binding        466             44 2.52e-30               2
+   G alpha (i) signalling events        315             31 2.94e-21               1
+   G alpha (q) signalling events        217             26 7.94e-20               1
+Peptide ligand-binding receptors        199             20 1.57e-13               1
+   G alpha (z) signalling events         48              9 2.86e-08              10
+   G alpha (s) signalling events        157             13 1.25e-07               1
+
+== module_M6 | GO_BP (collapsed groups; top 6) ==
+                                                                      term  term_size  query_in_term      fdr  terms_in_group
+adenylate cyclase-modulating G protein-coupled receptor signaling pathway        277             27 3.36e-20               2
+  phospholipase C-activating G protein-coupled receptor signaling pathway        154             18 2.62e-14               1
+                                          regulation of blood circulation        243             18 3.45e-11               6
+               regulation of G protein-coupled receptor signaling pathway        152             15 5.73e-11               2
+                                             regulation of blood pressure        157             14 1.16e-09               1
+adenylate cyclase-inhibiting G protein-coupled receptor signaling pathway        102             11 2.52e-08               1
+
+== module_M7 | Reactome (collapsed groups; top 6) ==
+                                                                                        term  term_size  query_in_term      fdr  terms_in_group
+                                                             HSF1-dependent transactivation         38             11 9.40e-14               5
+        HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand         57              8 1.10e-07               1
+                                            Mitochondrial unfolded protein response (UPRmt)         18              4 1.74e-04               1
+Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways         56              5 9.01e-04               2
+                                                ATF6 (ATF6-alpha) activates chaperone genes         10              3 9.01e-04               3
+                                                               Chaperone Mediated Autophagy         22              3 7.58e-03               2
+
+== module_M7 | GO_BP (collapsed groups; top 6) ==
+                                        term  term_size  query_in_term      fdr  terms_in_group
+                            protein folding        211             24 1.07e-20               3
+                          protein refolding         24             11 2.59e-16               1
+                           response to heat         74             13 2.12e-13               3
+chaperone-mediated protein complex assembly         23              7 1.14e-08               1
+                               ERAD pathway         95              8 2.03e-05               2
+      cellular response to unfolded protein         75              7 5.65e-05               5
+
+== module_M8 | Reactome (collapsed groups; top 6) ==
+                                      term  term_size  query_in_term      fdr  terms_in_group
+                    Biological oxidations        206             18 9.31e-13               2
+                       Glucose metabolism         84             10 2.32e-08               4
+Metabolism of amino acids and derivatives        361             15 1.37e-06               1
+     Metabolism of vitamins and cofactors        196             10 2.97e-05               2
+      Phase II - Conjugation of compounds         95              7 8.13e-05               2
+        Metabolism of folate and pterines         17              4 8.13e-05               1
+
+== module_M8 | GO_BP (collapsed groups; top 6) ==
+                                  term  term_size  query_in_term      fdr  terms_in_group
+    primary alcohol metabolic process         96             15 8.44e-15              10
+monocarboxylic acid metabolic process        427             24 1.08e-14               1
+     small molecule catabolic process        344             20 2.45e-12               1
+              amine metabolic process         64             11 1.33e-11               3
+modified amino acid metabolic process        173             14 1.59e-10               1
+  small molecule biosynthetic process        412             19 2.10e-10               2
+
+== module_M9 | Reactome (collapsed groups; top 6) ==
+                                                         term  term_size  query_in_term      fdr  terms_in_group
+                           Extracellular matrix organization        321             38 2.71e-37               4
+Assembly of collagen fibrils and other multimeric structures         61             17 2.35e-22               3
+                          Integrin cell surface interactions         85             15 1.28e-16               1
+                                           ECM proteoglycans         76             13 3.45e-14               3
+                      Non-integrin membrane-ECM interactions         80             12 2.17e-12              13
+                                  Anchoring fibril formation         15              7 4.50e-11               4
+
+== module_M9 | GO_BP (collapsed groups; top 6) ==
+                                                           term  term_size  query_in_term      fdr  terms_in_group
+                                  collagen fibril organization         59             17 1.72e-22               4
+                     protein O-linked glycosylation via xylose         52             10 4.49e-11               8
+                                    collagen metabolic process         52              7 1.45e-06               3
+                                    regulation of fibrinolysis         17              5 2.80e-06              23
+                                                 wound healing        268             11 2.13e-05               2
+negative regulation of cell-cell adhesion mediated by cadherin         11              4 2.55e-05               9
+
+== module_M10 | Reactome (collapsed groups; top 6) ==
+                                    term  term_size  query_in_term      fdr  terms_in_group
+                            Neddylation        232             11 1.83e-07               3
+            Striated Muscle Contraction         36              6 3.44e-07               2
+                         Macroautophagy        144              5 4.91e-03               5
+Degradation of the extracellular matrix        140              4 2.26e-02               1
+
+== module_M10 | GO_BP (collapsed groups; top 6) ==
+                                                              term  term_size  query_in_term      fdr  terms_in_group
+                                                   macroautophagy        215             14 6.49e-10               6
+                                               myofibril assembly         62              7 1.52e-06              10
+                                                        mitophagy         52              6 1.12e-05               9
+                                               muscle contraction        246             10 1.28e-05              10
+proteasome-mediated ubiquitin-dependent protein catabolic process        423             11 1.13e-04               1
+                                 positive regulation of autophagy        160              6 2.42e-03               2
+
+== module_M11 | Reactome (collapsed groups; top 6) ==
+                                                     term  term_size  query_in_term      fdr  terms_in_group
+                                         Neuronal System        412             21 8.23e-14               3
+                                      Muscle contraction        203             15 4.31e-12               2
+                     Glycogen breakdown (glycogenolysis)         15              6 2.80e-09               3
+                    Phase 4 - resting membrane potential         19              6 1.19e-08               3
+Assembly and cell surface presentation of NMDA receptors         44              7 5.13e-08               9
+                               Neurexins and neuroligins         57              6 5.26e-06               3
+
+== module_M11 | GO_BP (collapsed groups; top 6) ==
+                                            term  term_size  query_in_term      fdr  terms_in_group
+               regulation of membrane potential        407             22 5.29e-15               2
+ionotropic glutamate receptor signaling pathway         31              8 3.42e-10              10
+   modulation of chemical synaptic transmission        467             17 5.36e-09               2
+            calcium ion transmembrane transport        203             12 1.53e-08               3
+                     glycogen catabolic process         23              6 6.89e-08              11
+    inorganic ion import across plasma membrane        111              8 1.94e-06               4
+
+== module_M12 | Reactome (collapsed groups; top 6) ==
+                                       term  term_size  query_in_term      fdr  terms_in_group
+                 Signaling by Interleukins        443             29 4.24e-23               2
+                   Interleukin-1 signaling        101             12 1.13e-11              19
+       Chemokine receptors bind chemokines         57             10 1.56e-11               5
+Interleukin-4 and Interleukin-13 signaling        108             11 3.70e-10               1
+           TRAF6 mediated NF-kB activation         25              7 1.50e-09               5
+        Activation of NF-kappaB in B cells         54              8 8.20e-09               7
+
+== module_M12 | GO_BP (collapsed groups; top 6) ==
+                                       term  term_size  query_in_term      fdr  terms_in_group
+       cytokine-mediated signaling pathway        388             22 2.00e-16               1
+                     inflammatory response        403             21 4.43e-15               1
+  response to molecule of bacterial origin        280             18 2.52e-14               5
+          regulation of cell-cell adhesion        455             21 2.61e-14              13
+       regulation of inflammatory response        380             18 1.59e-12               3
+negative regulation of cytokine production        274             16 2.13e-12               3
+
+== module_M13 | Reactome (collapsed groups; top 6) ==
+                                                        term  term_size  query_in_term      fdr  terms_in_group
+Regulation of endogenous retroelements by KRAB-ZFP proteins         76             14 2.61e-18               3
+
+== module_M14 | Reactome (collapsed groups; top 6) ==
+                                  term  term_size  query_in_term      fdr  terms_in_group
+              RAB geranylgeranylation         65             12 6.49e-15               1
+RAB GEFs exchange GTP for GDP on RABs         90             11 8.42e-12               2
+             Cholesterol biosynthesis         27              6 4.04e-08               6
+                           Myogenesis         29              3 2.57e-03               1
+                     Signaling by BMP         31              3 2.85e-03               2
+      Adherens junctions interactions        233              5 2.34e-02               3
+
+== module_M14 | GO_BP (collapsed groups; top 6) ==
+                                                                    term  term_size  query_in_term      fdr  terms_in_group
+                                          cholesterol metabolic process         84             10 4.58e-10              13
+                                   calcium-dependent cell-cell adhesion         31              6 1.53e-07               9
+                                                  BMP signaling pathway         59              7 1.98e-07               8
+                                        intracellular protein transport        491             11 7.71e-05               1
+                                                    endosomal transport        278              7 2.60e-03               3
+fusion of sperm to egg plasma membrane involved in single fertilization         23              3 2.81e-03               1
+
+== module_M15 | Reactome (collapsed groups; top 6) ==
+                                                  term  term_size  query_in_term      fdr  terms_in_group
+                                             Kinesins         62             12 4.62e-19              63
+                                       HCMV Infection        131             12 1.04e-15               2
+Prefoldin mediated transfer of substrate  to CCT/TriC         28              5 1.08e-08               4
+                 Budding and maturation of HIV virion         28              4 9.47e-07              10
+                              HATs acetylate histones        108              5 8.08e-06               3
+        Amplification of signal from the kinetochores         94              3 1.99e-03               4
+
+== module_M15 | GO_BP (collapsed groups; top 6) ==
+                         term  term_size  query_in_term      fdr  terms_in_group
+  microtubule-based movement        457             24 1.19e-19               7
+microtubule bundle formation        122              8 6.88e-07               6
+            membrane fission         45              6 6.88e-07              37
+ microtubule-based transport        201              9 1.94e-06               6
+         cilium organization        365             11 2.80e-06               1
+       spermatid development        188              8 9.70e-06               5
+
+== module_M16 | Reactome (collapsed groups; top 6) ==
+                                                                term  term_size  query_in_term      fdr  terms_in_group
+                          RNA polymerase II transcribes snRNA genes         74             11 7.76e-13               7
+      Transcriptional regulation of white adipocyte differentiation         84             11 1.68e-12               4
+                         Formation of RNA Pol II elongation complex         58              7 7.48e-08              12
+                                       HIV Transcription Initiation         48              5 1.25e-05               6
+                                 NR1H2 and NR1H3-mediated signaling         46              4 2.27e-04               3
+Epigenetic regulation of gene expression by MLL3 and MLL4 complexes        103              5 3.38e-04               5
+
+== module_M16 | GO_BP (collapsed groups; top 6) ==
+                                                                 term  term_size  query_in_term      fdr  terms_in_group
+                                  transcription by RNA polymerase II        361             22 2.15e-20               4
+         regulation of transcription elongation by RNA polymerase II         92             12 1.99e-14               4
+                       transcription elongation by RNA polymerase II         61              9 2.23e-11               2
+positive regulation of transcription initiation by RNA polymerase II         61              6 2.49e-06               8
+                            snRNA transcription by RNA polymerase II         12              4 2.57e-06               4
+                                                     decidualization         17              3 6.75e-04               9
+
+== module_M17 | Reactome (collapsed groups; top 6) ==
+                              term  term_size  query_in_term      fdr  terms_in_group
+          Phospholipid metabolism        209             15 9.60e-15               3
+Sphingolipid de novo biosynthesis         37              4 1.85e-04               2
+     Acyl chain remodelling of PC         27              3 1.75e-03               2
+
+== module_M17 | GO_BP (collapsed groups; top 6) ==
+                                   term  term_size  query_in_term      fdr  terms_in_group
+        phospholipid metabolic process        360             16 2.54e-12               5
+phosphatidic acid biosynthetic process         32              7 9.79e-10               5
+        glycerolipid catabolic process         69              7 1.24e-07               5
+       neutral lipid metabolic process         91              6 1.21e-05              10
+         ceramide biosynthetic process         54              5 2.18e-05               6
+phosphatidylglycerol metabolic process         32              4 7.67e-05               1
+
+== module_M18 | Reactome (collapsed groups; top 6) ==
+                            term  term_size  query_in_term      fdr  terms_in_group
+Interferon alpha/beta signaling         76             14 7.02e-21               2
+     Interferon gamma signaling         96             11 4.42e-14               1
+         OAS antiviral response         11              4 4.22e-07               2
+     Endosomal/Vacuolar pathway         11              3 6.35e-05               7
+           SARS-CoV-2 Infection        301              7 3.01e-04               2
+        IFIT antiviral response         60              3 4.59e-03               1
+
+== module_M18 | GO_BP (collapsed groups; top 6) ==
+                                                                     term  term_size  query_in_term      fdr  terms_in_group
+                                               defense response to virus        217             16 4.84e-16               4
+                         negative regulation of viral genome replication         48              7 1.46e-08               5
+                      positive regulation of response to biotic stimulus        336             12 2.19e-08               4
+                           negative regulation of innate immune response         90              8 2.30e-08              12
+                                   interferon-mediated signaling pathway         61              7 4.21e-08               5
+regulation of cytoplasmic pattern recognition receptor signaling pathway        149              8 4.60e-07               2
+
+== module_M19 | Reactome (collapsed groups; top 6) ==
+                                 term  term_size  query_in_term      fdr  terms_in_group
+    O-linked glycosylation of mucins         65             14 4.26e-21               2
+        Keratan sulfate biosynthesis         29              6 7.18e-09               4
+              Sialic acid metabolism         33              6 1.24e-08               4
+Termination of O-glycan biosynthesis         26              5 1.71e-07               9
+        Glycosphingolipid metabolism         58              6 2.44e-07               3
+        N-Glycan antennae elongation         15              3 4.86e-05               3
+
+== module_M19 | GO_BP (collapsed groups; top 6) ==
+                                                     term  term_size  query_in_term      fdr  terms_in_group
+                       glycoprotein biosynthetic process        264             17 1.89e-17               2
+                     glycosphingolipid metabolic process         66              8 4.49e-10              10
+protein O-linked glycosylation via N-acetylgalactosamine         35              6 1.18e-08               2
+       keratan sulfate proteoglycan biosynthetic process         16              4 1.40e-06               6
+                    oligosaccharide biosynthetic process         26              4 7.63e-06               2
+                           ganglioside metabolic process         26              3 3.85e-04               2
+
+== module_M20 | Reactome (collapsed groups; top 6) ==
+                                term  term_size  query_in_term      fdr  terms_in_group
+Formation of the cornified envelope        129             10 4.59e-13               2
+        Tight junction interactions         30              5 2.38e-08               4
+           Intraflagellar transport         52              3 8.00e-04               3
+
+== module_M20 | GO_BP (collapsed groups; top 6) ==
+                                   term  term_size  query_in_term      fdr  terms_in_group
+    intermediate filament organization         76             10 2.81e-14               5
+calcium-independent cell-cell adhesion         21              5 1.76e-08               6
+                      skin development        173              7 1.16e-06               4
+    bicellular tight junction assembly         29              4 9.47e-06              11
+                intraciliary transport         52              4 5.99e-05               6
+        morphogenesis of an epithelium        273              6 1.59e-04               2
+
+== module_M21 | Reactome (collapsed groups; top 6) ==
+                                                                           term  term_size  query_in_term      fdr  terms_in_group
+                                                              Signaling by WNT        290             12 1.20e-15               5
+      Negative regulation of TCF-dependent signaling by WNT ligand antagonists         15              5 6.29e-11               1
+Disassembly of the destruction complex and recruitment of AXIN to the membrane         31              4 4.45e-07               1
+                                                    Signaling by WNT in cancer         34              3 6.80e-05               2
+                                                                PCP/CE pathway         81              3 7.26e-04               2
+
+== module_M21 | GO_BP (collapsed groups; top 6) ==
+                                                   term  term_size  query_in_term      fdr  terms_in_group
+                                 Wnt signaling pathway        123              9 1.06e-11               3
+          negative regulation of Wnt signaling pathway        154              7 1.62e-07               4
+                   non-canonical Wnt signaling pathway         47              4 3.06e-05               1
+                    cellular response to retinoic acid         61              4 7.74e-05               2
+positive regulation of canonical Wnt signaling pathway        102              4 4.42e-04               3
+                         pattern specification process        264              4 1.09e-02               2
+
+MODULES:
+ module  n_genes  n_genomic  n_transcriptomic  n_edges                                                                                                                                                                                                         hubs                                                                                                                                                                                                                                                          top_terms
+    M1      284          6               278     1166 TPT1, ACTB, ANXA1, EZR, LMNA, RPL24, RPS15A, RPL34, FAU, NPM1, UBE2H, DDX24, TIPARP, VDAC2, MIDN, ILF2, NOLC1, FSCN1, EIF4A3, TES, NR2C2, SF3B4, NUPR1, GTPBP4, EMD, CAD, NSF, CIT, H1-2, FOXA1, SRGN, EIF3A                                                  ribonucleoprotein complex biogenesis (GO_BP, FDR 1.6e-08, 30 genes); Processing of Capped Intron-Containing Pre-mRNA (Reactome, FDR 1.9e-07, 21 genes); regulation of RNA splicing (GO_BP, FDR 8.5e-07, 18 genes)
+    M2      236          7               229      874                            UBC, UBB, UBE2D3, TNFAIP3, NOTCH3, PPP2CA, HERC2, ACACA, PPP2R2A, ARIH1, RYBP, RLIM, CBX4, ATM, ATR, H2AJ, CDK2, SMURF2, UBE2D1, H2BC21, CCNE1, AGO3, BRCA2, H2BC5, H2BC4, H2AC20                                                                                                          DNA Repair (Reactome, FDR 8.4e-11, 28 genes); Signaling by NOTCH (Reactome, FDR 3.6e-09, 20 genes); Cellular Senescence (Reactome, FDR 4.9e-09, 18 genes)
+    M3      222          4               218      833                                                                                               FGFR3, EPHA2, ERBB2, RHOB, ERBB3, CAV1, EFNA1, MTOR, MET, SYK, PIK3R1, LMNB1, IRS1, FGF2, RAC2, HCK, NGFR, RET                            cell surface receptor protein tyrosine kinase signaling pathway (GO_BP, FDR 4.7e-30, 47 genes); RHO GTPase cycle (Reactome, FDR 1.5e-23, 45 genes); Constitutive Signaling by Aberrant PI3K in Cancer (Reactome, FDR 9.4e-12, 16 genes)
+    M4      191          4               187      545                                                                                                       SFN, MCL1, CDKN1A, MAP2K3, MYC, WWTR1, NEDD4L, YWHAH, HDAC5, FBXO32, SMAD7, EGR2, POU5F1, FOXO1, SMAD3 Nuclear Events (kinase and transcription factor activation) (Reactome, FDR 1.2e-23, 21 genes); Phosphorylated BMAL1:CLOCK (ARNTL:CLOCK) activates expression of core clock genes (Reactome, FDR 9.7e-11, 9 genes); circadian rhythm (GO_BP, FDR 1.8e-09, 16 genes)
+    M5      127          3               124      154                                                                                                                                                                                           VAPB, DDX39A, AGO2                                                                      phospholipid transport (GO_BP, FDR 2.8e-03, 7 genes); neurotransmitter secretion (GO_BP, FDR 2.8e-03, 6 genes); Acetylcholine Neurotransmitter Release Cycle (Reactome, FDR 3.2e-03, 3 genes)
+    M6      120          1               119      418                                                                                                                                                                                           GNA13, GNAI1, GNG4                                   GPCR ligand binding (Reactome, FDR 2.5e-30, 44 genes); G alpha (i) signalling events (Reactome, FDR 2.9e-21, 31 genes); adenylate cyclase-modulating G protein-coupled receptor signaling pathway (GO_BP, FDR 3.4e-20, 27 genes)
+    M7      113          2               111      339                                                                                               HSP90AA1, HSPA5, HSP90AB1, DNAJB1, HSP90B1, HSPA1B, HSPH1, DNAJA1, HSPD1, BAG3, COPS2, FKBP5, CFTR, RIN3, ESR2                                                                                                 protein folding (GO_BP, FDR 1.1e-20, 24 genes); protein refolding (GO_BP, FDR 2.6e-16, 11 genes); HSF1-dependent transactivation (Reactome, FDR 9.4e-14, 11 genes)
+    M8      105          3               102      217                                                                                                                                                                                                                                                                                 primary alcohol metabolic process (GO_BP, FDR 8.4e-15, 15 genes); monocarboxylic acid metabolic process (GO_BP, FDR 1.1e-14, 24 genes); Biological oxidations (Reactome, FDR 9.3e-13, 18 genes)
+    M9      101          7                94      339                                                                                                                                                                           SERPINH1, TGFB1, P4HA1, ITGA5, PLG                                   Extracellular matrix organization (Reactome, FDR 2.7e-37, 38 genes); collagen fibril organization (GO_BP, FDR 1.7e-22, 17 genes); Assembly of collagen fibrils and other multimeric structures (Reactome, FDR 2.3e-22, 17 genes)
+   M10       84          0                84      189                                                                                                                                                                                  SQSTM1, MAP1LC3B, MAVS, GAN                                                                                                         macroautophagy (GO_BP, FDR 6.5e-10, 14 genes); Neddylation (Reactome, FDR 1.8e-07, 11 genes); Striated Muscle Contraction (Reactome, FDR 3.4e-07, 6 genes)
+   M11       84          3                81      186                                                                                                                                                                                                CAMK2D, APBB1                                                                                           regulation of membrane potential (GO_BP, FDR 5.3e-15, 22 genes); Neuronal System (Reactome, FDR 8.2e-14, 21 genes); Muscle contraction (Reactome, FDR 4.3e-12, 15 genes)
+   M12       75          0                75      265                                                                                                                                                                                    NFKBIA, RELA, PSMD12, TNF                                                                              Signaling by Interleukins (Reactome, FDR 4.2e-23, 29 genes); cytokine-mediated signaling pathway (GO_BP, FDR 2.0e-16, 22 genes); inflammatory response (GO_BP, FDR 4.4e-15, 21 genes)
+   M13       69          0                69      187                                                                                                                                                                                                                                                                                                                                                                                   Regulation of endogenous retroelements by KRAB-ZFP proteins (Reactome, FDR 2.6e-18, 14 genes)
+   M14       67          1                66      110                                                                                                                                                                                                                                                                                RAB geranylgeranylation (Reactome, FDR 6.5e-15, 12 genes); RAB GEFs exchange GTP for GDP on RABs (Reactome, FDR 8.4e-12, 11 genes); cholesterol metabolic process (GO_BP, FDR 4.6e-10, 10 genes)
+   M15       65          1                64      254                                                                                                                                                                                        TUBA1A, TUBB3, TUBB2B                                                                                                            microtubule-based movement (GO_BP, FDR 1.2e-19, 24 genes); Kinesins (Reactome, FDR 4.6e-19, 12 genes); HCMV Infection (Reactome, FDR 1.0e-15, 12 genes)
+   M16       58          2                56      203                                                                                                                                                                        RXRA, BRD4, CDK9, GTF2F2, CDK7, CEBPB                         transcription by RNA polymerase II (GO_BP, FDR 2.2e-20, 22 genes); regulation of transcription elongation by RNA polymerase II (GO_BP, FDR 2.0e-14, 12 genes); RNA polymerase II transcribes snRNA genes (Reactome, FDR 7.8e-13, 11 genes)
+   M17       51          2                49      104                                                                                                                                                                                                                                                                                  Phospholipid metabolism (Reactome, FDR 9.6e-15, 15 genes); phospholipid metabolic process (GO_BP, FDR 2.5e-12, 16 genes); phosphatidic acid biosynthetic process (GO_BP, FDR 9.8e-10, 7 genes)
+   M18       49          0                49      136                                                                                                                                                                                                                                                                                       Interferon alpha/beta signaling (Reactome, FDR 7.0e-21, 14 genes); defense response to virus (GO_BP, FDR 4.8e-16, 16 genes); Interferon gamma signaling (Reactome, FDR 4.4e-14, 11 genes)
+   M19       47          1                46      129                                                                                                                                                                                                                                                                         O-linked glycosylation of mucins (Reactome, FDR 4.3e-21, 14 genes); glycoprotein biosynthetic process (GO_BP, FDR 1.9e-17, 17 genes); glycosphingolipid metabolic process (GO_BP, FDR 4.5e-10, 8 genes)
+   M20       36          0                36       84                                                                                                                                                                                                         KRT8                                                     intermediate filament organization (GO_BP, FDR 2.8e-14, 10 genes); Formation of the cornified envelope (Reactome, FDR 4.6e-13, 10 genes); calcium-independent cell-cell adhesion (GO_BP, FDR 1.8e-08, 5 genes)
+   M21       24          1                23       64                                                                                                                                                                                                                                                              Signaling by WNT (Reactome, FDR 1.2e-15, 12 genes); Wnt signaling pathway (GO_BP, FDR 1.1e-11, 9 genes); Negative regulation of TCF-dependent signaling by WNT ligand antagonists (Reactome, FDR 6.3e-11, 5 genes)

@@ -1,0 +1,32 @@
+,value
+string_release,12.5
+string_retrieved_at,2026-12-15 18:13 UTC
+string_address,https://version-12-5.string-db.org
+string_network_type,full functional network
+score_primary,0.4
+score_sensitivity,0.7
+text_mining,excluded (combined score recomputed from the six other channels)
+hub_rule,connected nodes in the top 10% (ties included) for degree AND closeness AND betweenness
+louvain_resolution,1.0
+seed,20261212
+module_min_genes,4
+reactome_release,98
+goa_release,2026-01-05
+go_ontology,releases/2026-07-26
+term_size,10-500
+min_query_genes_reported,3
+collapse_jaccard,0.5
+permutations,10000
+n_transcriptomic,2582
+n_genomic,56
+n_genomic_tested,47
+n_genomic_fdr05,15
+n_genomic_fdr05_up,6
+n_genomic_fdr05_down,9
+background_tested_protein_coding,14361
+background_fdr05,5413
+genomic_fdr05_fisher_p,0.45419071482432827
+genomic_fdr05_odds_ratio,0.7742450907743609
+shared_genes,8
+expected_shared,8.450247197270386
+shared_hypergeom_p,0.6272948990724733

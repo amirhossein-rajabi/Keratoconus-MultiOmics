@@ -1,0 +1,10 @@
+,value
+n_associations,64
+n_studies,5
+n_loci,62
+n_loci_multi_study,2
+n_entities,97
+n_gwas_entities,95
+n_clinvar_entities,2
+n_protein_coding,56
+n_noncoding_or_other,41

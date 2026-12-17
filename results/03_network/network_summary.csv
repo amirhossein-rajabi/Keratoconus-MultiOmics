@@ -1,0 +1,3 @@
+analysis,score_cutoff,input_genes,recognised_by_string,edges_all_channels,edges_without_text_mining,connected_nodes,isolated_nodes,n_components,largest_component,density_connected,louvain_modularity,n_modules,modules_ge4,hub_rule_degree_cut,n_hubs,n_top10_degree,n_top10_betweenness,n_top10_closeness,edges_transcriptomic_transcriptomic,edges_genomic_genomic,edges_cross_layer,cross_layer_expected,cross_layer_perm_p_excess,cross_layer_perm_p_depletion
+primary_0.40,0.4,2630,2597,23264,11792,2227,370,10,2208,0.0048,0.535,30,21,24,137,232,223,224,11147,20,625,497.32,0.1324,0.8686
+sensitivity_0.70,0.7,2630,2597,5336,3225,1488,1109,91,1257,0.0029,0.774,117,38,9,66,175,149,149,3045,8,172,135.67,0.1358,0.8694

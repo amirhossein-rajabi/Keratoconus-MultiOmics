@@ -1,0 +1,13 @@
+Characteristic,GSE151631,GSE77938
+Role,Discovery (transcriptomic layer),Validation
+Tissue; platform,"Whole cornea; Illumina HiSeq 2500, stranded total RNA","Cornea; Illumina RNA-seq, two sequencing batches (discovery, replication)"
+"Keratoconus / control, n",19 / 7 (healthy donor corneas),25 / 25 (non-keratoconus corneas)
+Batches (KC / control),—,discovery: 8 / 8; replication: 17 / 17
+"Age, years, mean ± SD (KC; control)",30.5 ± 12.7; 57.4 ± 15.9 (Wilcoxon P = 0.0042),not deposited
+"Age, years, median (range) (KC; control)",27 (17–69); 64 (25–75),not deposited
+"Sex, male / female (KC; control)",10 / 9; 3 / 4 (Fisher P = 1.00),not deposited
+Ancestry (KC; control),African American: 6; 4; European American: 0; 3; Middle Eastern: 12; 0 (Fisher P = 0.0007),not deposited
+Model,~ sex + age (per 10 y) + group,~ batch + group
+Genes tested (unique protein-coding symbols),"16,267 (14,361)","24,492 (15,287)"
+Genes at FDR < 0.05 (protein-coding),"5,981 (5,418)","12,080 (8,539)"
+QC-flagged samples (kept),"LE4C, DN5487, DN5511, KC406","KR_15, KR_18, KR_19, KR_21, KR_24, KR_26"

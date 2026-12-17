@@ -1,0 +1,98 @@
+gene_entity,source,hgnc_symbol,hgnc_match,locus_group,protein_coding,n_associations,studies,best_p,lead_variants,loci
+PNPLA2,GWAS,PNPLA2,approved,protein-coding gene,True,1,GCST009677,5e-11,,33
+RPLP2,GWAS,RPLP2,approved,protein-coding gene,True,2,GCST009677; GCST90013442,1e-26,rs7117921,33
+MAP3K19,GWAS,MAP3K19,approved,protein-coding gene,True,1,GCST001261,1e-09,rs4954218,6
+LINC00970,GWAS,LINC00970,approved,non-coding RNA,False,1,GCST90013442,5e-10,rs1200108,2
+MRPS14,GWAS,MRPS14,approved,protein-coding gene,True,1,GCST90013442,3e-09,rs6669560,3
+ENTR1P2,GWAS,ENTR1P2,approved,pseudogene,False,1,GCST90013442,3e-09,rs6669560,3
+MIR29B2CHG,GWAS,MIR29B2CHG,approved,non-coding RNA,False,1,GCST90013442,8e-09,rs761276,4
+LRP1B,GWAS,LRP1B,approved,protein-coding gene,True,1,GCST90013442,5e-10,rs116792882,7
+FNDC3B,GWAS,FNDC3B,approved,protein-coding gene,True,1,GCST90013442,1e-26,rs4894414,9
+FST,GWAS,FST,approved,protein-coding gene,True,1,GCST90013442,3e-18,rs12515400,12
+RPL13AP13,GWAS,RPL13AP13,approved,pseudogene,False,1,GCST90013442,3e-18,rs12515400,12
+LOX,GWAS,LOX,approved,protein-coding gene,True,1,GCST90013442,2e-20,rs840464,14
+ZNF474,GWAS,ZNF474,approved,protein-coding gene,True,1,GCST90013442,2e-20,rs840464,14
+FTH1P5,GWAS,FTH1P5,approved,pseudogene,False,1,GCST90013442,6e-11,rs6904450,18
+TIAL1P1,GWAS,TIAL1P1,approved,pseudogene,False,1,GCST90013442,6e-11,rs6904450,18
+COL12A1,GWAS,COL12A1,approved,protein-coding gene,True,1,GCST90013442,3e-25,rs35523808,19
+NDUFAF6,GWAS,NDUFAF6,approved,protein-coding gene,True,1,GCST90013442,3e-10,rs1453379,25
+LINC01235,GWAS,LINC01235,approved,non-coding RNA,False,1,GCST90013442,3e-19,rs1324175,26
+LINC00583,GWAS,LINC00583,approved,non-coding RNA,False,1,GCST90013442,3e-19,rs1324175,26
+RPL36P14,GWAS,RPL36P14,approved,pseudogene,False,1,GCST90013442,3e-11,rs2417930,27
+RPL36AP35,GWAS,RPL36AP35,approved,pseudogene,False,1,GCST90013442,3e-11,rs2417930,27
+RXRA,GWAS,RXRA,approved,protein-coding gene,True,2,GCST90013442; GCST90480060,2e-28,rs3118518; rs943423,29
+COL5A1,GWAS,COL5A1,approved,protein-coding gene,True,2,GCST90013442; GCST90480060,2e-28,rs3118518; rs943423,29
+LINC02692,GWAS,LINC02692,approved,non-coding RNA,False,1,GCST90013442,1e-11,rs11145948,30
+LCN12,GWAS,LCN12,approved,protein-coding gene,True,1,GCST90013442,1e-11,rs11145948,30
+RNA5SP318,GWAS,RNA5SP318,approved,pseudogene,False,1,GCST90013442,2e-08,rs117905623,31
+SNRPEP8,GWAS,SNRPEP8,approved,pseudogene,False,1,GCST90013442,2e-08,rs117905623,31
+EIF3A,GWAS,EIF3A,approved,protein-coding gene,True,1,GCST90013442,4e-12,rs658352,32
+PIDD1,GWAS,PIDD1,approved,protein-coding gene,True,1,GCST90013442,1e-26,rs7117921,33
+FAM76B,GWAS,FAM76B,approved,protein-coding gene,True,1,GCST90013442,1e-09,rs11021221,34
+LNCRNA-IUR,GWAS,LNCRNA-IUR,approved,non-coding RNA,False,1,GCST90013442,1e-09,rs11021221,34
+GRIN2B,GWAS,GRIN2B,approved,protein-coding gene,True,1,GCST90013442,2e-09,rs17340879,36
+MRPS18CP4,GWAS,MRPS18CP4,approved,pseudogene,False,1,GCST90013442,2e-09,rs17340879,36
+GALNT6,GWAS,GALNT6,approved,protein-coding gene,True,1,GCST90013442,7e-10,rs3782473,38
+LINC00598,GWAS,LINC00598,approved,non-coding RNA,False,1,GCST90013442,6e-35,rs2721051,40
+FOXO1,GWAS,FOXO1,approved,protein-coding gene,True,1,GCST90013442,6e-35,rs2721051,40
+KLF5,GWAS,KLF5,approved,protein-coding gene,True,1,GCST90013442,3e-12,rs17285550,42
+TNFAIP8L3,GWAS,TIPE3,previous symbol,protein-coding gene,True,1,GCST90013442,8e-10,rs11634895,44
+MIR4713HG,GWAS,MIR4713HG,approved,non-coding RNA,False,1,GCST90013442,8e-10,rs11634895,44
+RORA,GWAS,RORA,approved,protein-coding gene,True,1,GCST90013442,2e-08,rs76194223,45
+SMAD3,GWAS,SMAD3,approved,protein-coding gene,True,1,GCST90013442,2e-26,rs12912010,46
+LINC02182,GWAS,LINC02182,approved,non-coding RNA,False,1,GCST90013442,4e-20,rs11117401,49
+KIF1C-AS1,GWAS,KIF1C-AS1,approved,non-coding RNA,False,1,GCST90013442,2e-14,rs12603055,50
+KIF1C,GWAS,KIF1C,approved,protein-coding gene,True,1,GCST90013442,2e-14,rs12603055,50
+ALDH3A1,GWAS,ALDH3A1,approved,protein-coding gene,True,1,GCST90013442,9e-12,rs4646785,52
+MIR193A,GWAS,MIR193A,approved,non-coding RNA,False,1,GCST90013442,3e-10,rs56161228,53
+RAB11FIP4,GWAS,RAB11FIP4,approved,protein-coding gene,True,1,GCST90013442,3e-10,rs56161228,53
+SKAP1,GWAS,SKAP1,approved,protein-coding gene,True,1,GCST90013442,5e-09,rs12948086,54
+COL1A1,GWAS,COL1A1,approved,protein-coding gene,True,1,GCST90013442,3e-09,rs2075556,56
+STK35,GWAS,STK35,approved,protein-coding gene,True,1,GCST90013442,3e-11,rs6106210,58
+RPL7P2,GWAS,RPL7P2,approved,pseudogene,False,1,GCST90013442,3e-11,rs6106210,58
+Y_RNA,GWAS,,no HGNC match,no HGNC match,False,1,GCST90013442,7e-12,rs76747345,59
+LINC01684,GWAS,LINC01684,approved,non-coding RNA,False,1,GCST90013442,7e-12,rs76747345,59
+LINC01695,GWAS,LINC01695,approved,non-coding RNA,False,1,GCST90013442,4e-12,rs2143683,60
+COL6A1,GWAS,COL6A1,approved,protein-coding gene,True,1,GCST90013442,9e-12,rs142493024,61
+AIFM3,GWAS,AIFM3,approved,protein-coding gene,True,1,GCST90013442,4e-09,rs756878,62
+PTGER3,GWAS,PTGER3,approved,protein-coding gene,True,1,GCST90837424,8e-10,rs2300163,1
+EYA1,GWAS,EYA1,approved,protein-coding gene,True,1,GCST90837424,3e-08,rs1077435,24
+XKR9,GWAS,XKR9,approved,protein-coding gene,True,1,GCST90837424,3e-08,rs1077435,24
+ASS1,GWAS,ASS1,approved,protein-coding gene,True,1,GCST90837424,3e-08,rs141365191,28
+CHTF8,GWAS,CHTF8,approved,protein-coding gene,True,1,GCST90837424,8e-10,rs3743680,47
+DERPC,GWAS,DERPC,approved,protein-coding gene,True,1,GCST90837424,8e-10,rs3743680,47
+NDST3,GWAS,NDST3,approved,protein-coding gene,True,1,GCST90480060,2e-12,rs144619021,10
+LINC02264,GWAS,LINC02264,approved,non-coding RNA,False,1,GCST90480060,2e-12,rs144619021,10
+SPRY4-AS1,GWAS,SPRY4-AS1,approved,non-coding RNA,False,1,GCST90480060,3e-12,rs574177860,15
+U3,GWAS,,no HGNC match,no HGNC match,False,1,GCST90480060,1e-14,rs544696584,16
+ARHGEF37,GWAS,ARHGEF37,approved,protein-coding gene,True,1,GCST90480060,1e-14,rs544696584,16
+MCTP1,GWAS,MCTP1,approved,protein-coding gene,True,1,GCST90480060,3e-11,rs182443557,13
+LINC01876,GWAS,LINC01876,approved,non-coding RNA,False,1,GCST90480060,6e-12,rs183801341,8
+VWC2,GWAS,VWC2,approved,protein-coding gene,True,1,GCST90480060,1e-12,rs192984922,20
+DDX43P2,GWAS,DDX43P2,approved,pseudogene,False,1,GCST90480060,1e-12,rs192984922,20
+NUAK1,GWAS,NUAK1,approved,protein-coding gene,True,1,GCST90480060,2e-11,rs574037063,39
+ST13P3,GWAS,ST13P3,approved,pseudogene,False,1,GCST90480060,2e-11,rs574037063,39
+PRR20A,GWAS,PRR20A,approved,protein-coding gene,True,1,GCST90480060,5e-13,rs962307678,41
+RN7SKP6,GWAS,RN7SKP6,approved,pseudogene,False,1,GCST90480060,5e-13,rs962307678,41
+C3P1,GWAS,C3P1,approved,pseudogene,False,1,GCST90480060,2e-16,rs375290574,57
+RDH8,GWAS,RDH8,approved,protein-coding gene,True,1,GCST90480060,2e-16,rs375290574,57
+PWRN1,GWAS,PWRN1,approved,non-coding RNA,False,1,GCST90480060,1e-11,rs549382303,43
+MLYCD,GWAS,MLYCD,approved,protein-coding gene,True,1,GCST90480060,4e-12,rs181856846,48
+HSBP1,GWAS,HSBP1,approved,protein-coding gene,True,1,GCST90480060,4e-12,rs181856846,48
+ZNF652-AS1,GWAS,ZNF652-AS1,approved,non-coding RNA,False,1,GCST90480060,1e-11,rs914678483,55
+NGFR,GWAS,NGFR,approved,protein-coding gene,True,1,GCST90480060,1e-11,rs914678483,55
+RNF138P2,GWAS,RNF138P2,approved,pseudogene,False,1,GCST90480060,2e-11,rs185418622,21
+RNU1-14P,GWAS,RNU1-14P,approved,pseudogene,False,1,GCST90480060,2e-11,rs185418622,21
+RPS18P12,GWAS,RPS18P12,approved,pseudogene,False,1,GCST90480060,6e-12,rs532547695,51
+HS3ST3B1,GWAS,HS3ST3B1,approved,protein-coding gene,True,1,GCST90480060,6e-12,rs532547695,51
+IRX1,GWAS,IRX1,approved,protein-coding gene,True,1,GCST90480060,4e-12,rs575273090,11
+LINC02063,GWAS,LINC02063,approved,non-coding RNA,False,1,GCST90480060,4e-12,rs575273090,11
+SH2D6,GWAS,SH2D6,approved,protein-coding gene,True,1,GCST90480060,2e-11,rs552411949,5
+KU-MEL-3,GWAS,,no HGNC match,no HGNC match,False,1,GCST90480060,1e-11,rs374478814,17
+LINC02533,GWAS,LINC02533,approved,non-coding RNA,False,1,GCST90480060,1e-11,rs374478814,17
+MRPS35,GWAS,MRPS35,approved,protein-coding gene,True,1,GCST90480060,9e-14,rs188993616,37
+LINC02763,GWAS,LINC02763,approved,non-coding RNA,False,1,GCST90480060,2e-11,rs117202086,35
+TMEM213,GWAS,TMEM213,approved,protein-coding gene,True,1,GCST90480060,5e-12,rs373192492,22
+PSD3,GWAS,PSD3,approved,protein-coding gene,True,1,GCST90480060,4e-12,rs567010138,23
+RET,ClinVar,RET,approved,protein-coding gene,True,0,,,,
+WNT1,ClinVar,WNT1,approved,protein-coding gene,True,0,,,,

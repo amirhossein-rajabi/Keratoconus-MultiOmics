@@ -1,0 +1,8 @@
+"analysis","n_KC","n_ctrl","n_layer_genes_confirmed","pct"
+"primary (all 26 samples)",19,7,2582,100
+"no covariates",19,7,2431,94.2
+"QC-flagged samples removed",18,4,897,34.7
+"control DN5487 removed",19,6,1700,65.8
+"African American donors only",6,4,1931,74.8
+"shared age range (25-69 y)",12,6,2479,96
+"leave-one-sample-out (26 refits): confirmed in all",NA,NA,1601,62

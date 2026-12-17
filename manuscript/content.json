@@ -1,0 +1,755 @@
+{
+ "blocks": [
+  {
+   "t": "h1",
+   "text": "Methods"
+  },
+  {
+   "t": "h2",
+   "text": "Study design"
+  },
+  {
+   "t": "p",
+   "text": "We analysed keratoconus (KC) as a single disease with two evidence layers (Fig. 1). The genomic layer contains genes from genome-wide association studies and from pathogenic ClinVar records. The transcriptomic layer contains protein-coding genes that were differentially expressed in a discovery RNA-seq dataset of human corneas (GSE151631). A second RNA-seq dataset (GSE77938) was used only to validate the direction of change of the transcriptomic hub genes and of the layer as a whole. Genes of both layers were joined in one protein–protein association network (STRING), analysed for hubs and modules, and annotated by over-representation analysis (ORA). Gene identity and gene type (protein-coding, non-coding RNA, pseudogene) were taken from the HGNC approved-symbol set (complete set downloaded in December 2026). All analyses were scripted (Python and R) and are deposited at github.com/amirhossein-rajabi/KeratoconusMultiOmics."
+  },
+  {
+   "t": "h2",
+   "text": "Genomic layer"
+  },
+  {
+   "t": "p",
+   "text": "GWAS associations were taken from the GWAS Catalog for the trait keratoconus (MONDO_0015486) and filtered to P < 5E-8. This gave 64 associations from 5 studies (Supplementary Table S3); mapped genes are those the catalog assigns to each variant. Variants less than 500 kb apart on the same chromosome were counted as one locus. ClinVar variants were selected when the clinical significance was pathogenic or likely pathogenic and the review status was at least one star; this selection gave two genes, RET (NM_020975.6:c.1832G>A, p.Cys611Tyr, pathogenic, 2 stars) and WNT1 (NM_005430.4:c.1063G>T, p.Val355Phe, likely pathogenic, 1 star; Supplementary Table S4). GWAS-mapped and ClinVar genes were merged into gene entities; only protein-coding entities (HGNC locus group “protein-coding gene”) enter the network, because STRING covers proteins. Entities that are non-coding RNAs, pseudogenes or without an HGNC match are listed in Supplementary Table S1."
+  },
+  {
+   "t": "h2",
+   "text": "Transcriptomic datasets and differential expression"
+  },
+  {
+   "t": "p",
+   "text": "Two public bulk RNA-seq datasets of human corneas were used (Table 1). GSE151631 (discovery) contains 19 keratoconus corneas and 7 healthy donor corneas with age, sex and ancestry recorded. GSE77938 (validation) contains 25 keratoconus and 25 non-keratoconus corneas sequenced in two batches (discovery: 8 + 8; replication: 17 + 17); the repository gives disease state and batch but no age, sex or other donor information, and its non-keratoconus corneas are not described as healthy. Raw gene counts and sample annotation were downloaded from GEO in December 2026 (GSE151631 count matrix with gene symbols; GSE77938 gene-level count files of both batches with Ensembl gene identifiers, mapped to HGNC symbols)."
+  },
+  {
+   "t": "p",
+   "text": "Each dataset was analysed with DESeq2 (version 1.50.2, R 4.5.3): median-of-ratios normalisation, genes kept when at least 10 raw counts were present in at least as many samples as the smaller group (7 in GSE151631; 25 in GSE77938), and a Wald test with Benjamini–Hochberg false discovery rate (FDR). The design was ~ sex + age (per 10 years) + group for GSE151631 and ~ batch + group for GSE77938, with the control group as the reference; log2 fold changes (log2FC) are positive when expression is higher in keratoconus and are the unshrunk maximum-likelihood estimates; because genes in the layer are well expressed (median normalised count 407 in GSE151631 and 983 in GSE77938), inflation of fold changes of low-count genes is limited. Sample quality was assessed on variance-stabilised counts by principal component analysis (500 most variable genes) and by the robust z-score (median and MAD) of each sample's mean distance to all others; samples with z > 3.5 or a library size below a quarter of the median were flagged. Flagged samples were kept in all primary analyses and removed only in sensitivity analyses. Where several rows mapped to one HGNC symbol, the row with the larger mean count was used."
+  },
+  {
+   "t": "h2",
+   "text": "Transcriptomic layer"
+  },
+  {
+   "t": "p",
+   "text": "The transcriptomic layer consists of the protein-coding genes with FDR < 0.05 and an absolute log2FC above 1.0 (a two-fold change) in GSE151631. The threshold is a conventional value that was fixed before the network was built; it was not chosen to obtain a particular number of genes. Counts of genes, and the share of genes with higher expression in keratoconus, at other thresholds are given in Supplementary Table S10. No gene was selected using GSE77938."
+  },
+  {
+   "t": "h2",
+   "text": "Robustness of the transcriptomic layer"
+  },
+  {
+   "t": "p",
+   "text": "The genes of the layer were re-examined without being re-selected: a gene counted as confirmed in a re-analysis when it had FDR < 0.05 and the same direction as in the primary analysis. The re-analyses of GSE151631 were (i) the model without covariates, (ii) removal of the QC-flagged samples (LE4C, DN5487, DN5511, KC406), (iii) removal of the control donor DN5487 alone, (iv) African American donors only (the one ancestry group that contains both cases and controls; model ~ age + group), (v) the age range common to both groups (25–69 years), and (vi) leave-one-sample-out, in which each of the 26 samples was removed in turn and the model refitted (Supplementary Tables S12 and S13)."
+  },
+  {
+   "t": "h2",
+   "text": "Network construction"
+  },
+  {
+   "t": "p",
+   "text": "The 2,630 unique genes of the two layers (56 genomic and 2,582 transcriptomic protein-coding genes; 8 genes belong to both layers) were mapped to STRING version 12.5 (https://version-12-5.string-db.org; human, full functional network, retrieved 2026-12-15 18:13 UTC); 33 genes whose current HGNC symbol is not recognised by STRING could not be mapped and are not part of the network. Interactions were retrieved with a combined score of at least 0.40 over all evidence channels. Text-mining evidence was excluded: the combined score was recomputed from the six other channels (neighbourhood, gene fusion, co-occurrence, co-expression, experiments, databases) with STRING's own combination rule (prior 0.041), which reproduced the score returned by STRING for the full channel set with a median absolute difference of 0.0004. The primary network contains edges with a recomputed score of at least 0.40; a stricter network (≥ 0.70) was analysed as sensitivity analysis. The channel scores, the all-channel score and the recomputed score of every retrieved edge are given in Supplementary Table S15."
+  },
+  {
+   "t": "h2",
+   "text": "Network analysis"
+  },
+  {
+   "t": "p",
+   "text": "Betweenness and closeness centrality were computed on the unweighted graph. Hubs were defined as connected nodes that were in the top 10 % (ties at the cut-off included) for degree, for closeness and for betweenness simultaneously. The ten highest nodes for each measure are listed in Supplementary Table S16. Modules were detected by Louvain community detection (resolution 1.0, edge weight = recomputed score, fixed random seed); modules with at least four genes were interpreted. To test whether edges between genomic and transcriptomic genes were more or less frequent than expected, layer labels were permuted over the nodes 10,000 times and the number of cross-layer edges compared with the observed number (genes that belong to both layers were counted as genomic). Figure 3 was drawn in Python (NetworkX 3.7 and matplotlib): genes are arranged within their module by a force-directed (Fruchterman–Reingold) layout, and the modules are placed by a force-directed layout of the module graph with overlap removal. The network is also exported as GraphML, GEXF and as node and edge tables for Gephi or Cytoscape. Isolated genes are not drawn in Figure 3 but are listed in Supplementary Table S14. For the hubs, we also report whether the transcriptomic change was confirmed in the re-analyses of GSE151631 (see above): a hub is called robust when it remained significant (FDR < 0.05, same direction) after removal of control DN5487 and in at least 90 % of the leave-one-out refits."
+  },
+  {
+   "t": "h2",
+   "text": "Validation in GSE77938"
+  },
+  {
+   "t": "p",
+   "text": "For every gene of the transcriptomic layer, and for the transcriptomic hub genes separately, we determined whether the log2FC in GSE77938 had the same sign as in GSE151631. The proportion of genes with the same direction was compared with 50 % by a two-sided binomial test and with the proportion among genes tested in GSE151631 that are not in the layer, which is above 50 % because the two datasets share part of the keratoconus signal. No gene was added to or removed from the layer on the basis of this comparison, and no multiple-testing correction applies because only direction is compared."
+  },
+  {
+   "t": "h2",
+   "text": "Enrichment analysis"
+  },
+  {
+   "t": "p",
+   "text": "Over-representation of Reactome pathways (release 98) and Gene Ontology Biological Process terms (annotations GOA 2026-01-05; ontology 2026-07-26; annotations propagated to parent terms) was tested with a one-sided hypergeometric test. Only terms with 10–500 annotated genes in the background were tested, a term was reported when at least three query genes belonged to it, and P values were adjusted by Benjamini–Hochberg over all tested terms (FDR < 0.05). Terms sharing at least half of their query genes (Jaccard index ≥ 0.5) were collapsed into one group, and the best term is shown. The background was the 14,361 unique protein-coding gene symbols tested in GSE151631 for the transcriptomic layer (Table 1; a few symbols occur in more than one row of the count matrix and were counted once), and all 19,300 HGNC protein-coding genes for the genomic layer, the core network, the hubs and the modules. The genome-wide background was used for these sets because they combine both layers and because 9 genomic genes (ZNF474, GRIN2B, PTGER3, DERPC, NDST3, PRR20A, RDH8, TMEM213, WNT1) were not expressed at a testable level in the cornea datasets and would have been removed by an expression-based background; as most genes of the network passed the cornea expression filter, a genome-wide background can make tissue-typical pathways appear more enriched. Because pathway annotation is denser for well-studied genes, enrichment of hubs and modules is descriptive."
+  },
+  {
+   "t": "h2",
+   "text": "Designs that were evaluated and not used"
+  },
+  {
+   "t": "p",
+   "text": "Two other designs were run before the final one and are reported for transparency. First, the transcriptomic layer was defined as the genes that were differentially expressed in the same direction in both GSE151631 and GSE77938 (FDR < 0.05 in both, |log2FC| above a common threshold; 965 genes at a threshold of 0.5). Second, a third dataset, GSE112155 (corneal epithelium of 10 keratoconus patients, all male, and 10 myopia patients as controls, 6 male and 4 female; DESeq2 with batch, sex and group), was used to validate the hubs of that network. This validation failed (see Results) and the design was replaced by the one described above; all three analyses are in the repository and in Supplementary Tables S27–S29."
+  },
+  {
+   "t": "h2",
+   "text": "Software"
+  },
+  {
+   "t": "p",
+   "text": "DESeq2 1.50.2 (R 4.5.3); Python 3.13 with pandas 3.0.5, SciPy 1.18, NetworkX 3.7 and matplotlib 3.11; all figures use Times New Roman (or the metrically identical Liberation Serif). Code and all intermediate tables are in the repository (scripts 01–07; run_all.sh)."
+  },
+  {
+   "t": "h1",
+   "text": "Results"
+  },
+  {
+   "t": "h2",
+   "text": "Genomic layer"
+  },
+  {
+   "t": "p",
+   "text": "The 64 genome-wide significant associations came from 5 studies and fell into 62 loci; two loci were reported by more than one study (chromosome 9 locus with RXRA and COL5A1, and chromosome 11 locus with PIDD1, RPLP2 and PNPLA2). The associations per study were 36, 22, 4, 1, 1 (Supplementary Tables S2 and S3). Together with the two ClinVar genes this gave 97 gene entities (95 from GWAS, 2 from ClinVar), of which 56 were protein-coding (54 from GWAS plus RET and WNT1), 21 non-coding RNAs, 17 pseudogenes and 3 without an HGNC match. The 56 protein-coding genes were enriched for collagen biology: Assembly of collagen fibrils and other multimeric structures (5 genes, FDR 4.7E-4) and negative regulation of fat cell differentiation (4 genes, FDR 0.009); collagen fibril organization (4 genes, FDR 0.013)."
+  },
+  {
+   "t": "h2",
+   "text": "Two corneal transcriptomes"
+  },
+  {
+   "t": "p",
+   "text": "The cohorts differ strongly (Table 1). In GSE151631 keratoconus donors were younger than controls (mean 30.5 ± 12.7 versus 57.4 ± 15.9 years, Wilcoxon P = 0.0042), sex was balanced (P = 1.00), and ancestry was strongly associated with disease (Fisher P = 0.0007; all 12 Middle Eastern donors had keratoconus and all 3 European American donors were controls). Disease state was the main axis of variation in both datasets (PC1, 48 % of variance in GSE151631, correlation with disease 0.86, with age -0.56; PC1 58 % in GSE77938, correlation with disease -0.79, with batch 0.28; Fig. 2a,b). After adjustment, 5,981 of 16,267 tested genes were differentially expressed in GSE151631 (FDR < 0.05; 5,418 protein-coding) and 12,080 of 24,492 in GSE77938 (8,539 protein-coding). 4 samples of GSE151631 (LE4C, DN5487, DN5511, KC406) and 6 of GSE77938 (KR_15, KR_18, KR_19, KR_21, KR_24, KR_26) were flagged by the quality criterion; the flagged samples of GSE151631 were three of the seven controls and one keratoconus cornea, and all flagged samples of GSE77938 were non-keratoconus corneas."
+  },
+  {
+   "t": "h2",
+   "text": "Transcriptomic layer"
+  },
+  {
+   "t": "p",
+   "text": "Using FDR < 0.05 and |log2FC| > 1.0 in GSE151631 gave 2,582 protein-coding genes, 1,143 with higher and 1,439 with lower expression in keratoconus (44 % higher). Increasing the threshold shifted the balance towards lower expression (4,898 genes with 50 % higher at 0.5; 1,370 genes with 34 % higher at 1.5; Supplementary Table S10). The layer was enriched in Class A/1 (Rhodopsin-like receptors) (47 genes, FDR 4.6E-4); Interleukin-4 and Interleukin-13 signaling (32 genes, FDR 0.002); Signaling by Interleukins (95 genes, FDR 0.004), and, among GO terms, negative regulation of cell population proliferation (136 genes, FDR 2.0E-6); response to bacterium (106 genes, FDR 2.8E-6) (Fig. 4a)."
+  },
+  {
+   "t": "p",
+   "text": "The layer depended on which samples were analysed (Supplementary Tables S12 and S13). Of the 2,582 genes, 2,431 were confirmed without covariates, 2,479 in the shared age range, and 1,931 in African American donors only (n = 6 versus 4). Removing the QC-flagged samples left only 4 controls and 897 genes (35 %) remained significant; removing the single control DN5487 alone left 1,700 genes (66 %). 1,601 genes were confirmed in all 26 leave-one-out refits (2,327 in at least 90 %), and the number of confirmed genes per refit ranged from 1,700 to 2,563. With few controls, loss of significance is expected, and the direction of change was less affected than the FDR: the independent validation below addresses this directly."
+  },
+  {
+   "t": "h2",
+   "text": "Genomic genes in the cornea transcriptome"
+  },
+  {
+   "t": "p",
+   "text": "Of the 56 protein-coding genomic genes, 47 were tested in GSE151631 (the others, ZNF474, GRIN2B, PTGER3, DERPC, NDST3, PRR20A, RDH8, TMEM213, WNT1, did not pass the expression filter). 15 of the 47 had FDR < 0.05 (6 higher and 9 lower in keratoconus), no more than expected from all tested genes (Fisher P = 0.45, odds ratio 0.77). 8 genomic genes were also in the transcriptomic layer (expected by chance: 8.5; hypergeometric P = 0.63), so the two layers overlap as much as expected by chance."
+  },
+  {
+   "t": "h2",
+   "text": "Integrated network"
+  },
+  {
+   "t": "p",
+   "text": "STRING recognised 2,597 of 2,630 genes. 23,264 interactions had a combined score of at least 0.40 over all channels, and 87 % of them carried text-mining evidence; after excluding text mining 11,792 edges remained at a score of at least 0.40 (primary network). These connected 2,227 genes in 10 components, the largest with 2,208 genes, while 370 genes had no edge (Fig. 3; Supplementary Tables S14 and S15). There were 11,147 edges between transcriptomic genes, 20 between genomic genes and 625 between the layers, as many as expected for random labels (497; permutation P for excess = 0.132). Community detection gave 30 modules (modularity 0.535), 21 of which contained at least four genes (Table 3, Supplementary Table S14)."
+  },
+  {
+   "t": "p",
+   "text": "137 hubs were identified (132 transcriptomic including 1 that also belong to the genomic layer, 5 genomic only; Table 2, Supplementary Table S17): 232, 223 and 224 genes were in the top 10 % for degree, betweenness and closeness, respectively, and the hubs are those in all three. The hubs with the highest degree were AGO2, UBC, UBB, UBE2H, DDX39A, BRD4, CIT, HSP90AA1, NR2C2, TIPARP, RELA, ACTB. The genomic hubs were SMAD3, RXRA, FOXO1, EIF3A, NGFR, RET. The hubs were enriched in Diseases of signal transduction by growth factor receptors and second messengers (31 genes, FDR 3.7E-13); Cellular Senescence (19 genes, FDR 1.6E-11), and the core network (2,227 connected genes) in Signaling by Interleukins (97 genes, FDR 2.7E-4); HSF1-dependent transactivation (18 genes, FDR 2.7E-4); Nuclear Events (kinase and transcription factor activation) (23 genes, FDR 6.8E-4). In the stricter network (score ≥ 0.70) 3,225 edges connected 1,488 genes, 66 hubs were found, and 46 of them (34 % of the primary hubs) were also hubs in the primary network."
+  },
+  {
+   "t": "h2",
+   "text": "Validation of the hubs in GSE77938"
+  },
+  {
+   "t": "p",
+   "text": "131 of the 132 transcriptomic hubs were tested in GSE77938, and 107 of them (81.7 %) changed in the same direction as in GSE151631 (binomial P = 1.0E-13); 70 of them also had FDR < 0.05 in GSE77938 (Fig. 2c,d; Supplementary Table S18). For all 2,490 layer genes tested in GSE77938 the proportion was 70.0 %, compared with 57.6 % for the remaining tested genes. The hubs were thus more concordant than the layer as a whole, and the layer more concordant than other genes, but 24 hubs did not replicate in direction (flagged in Table 2 and Supplementary Table S17). Of the 132 transcriptomic hubs, 97 (73 %) were robust to the removal of control DN5487 and to leave-one-out re-analysis of GSE151631, compared with 65 % of all layer genes; 80 hubs were both robust in GSE151631 and concordant in GSE77938 (Supplementary Table S17)."
+  },
+  {
+   "t": "p",
+   "text": "Module M1 (284 genes: 6 genomic, 278 transcriptomic; 1166 edges; hubs: TPT1, ACTB, ANXA1, EZR, LMNA). Enriched in ribonucleoprotein complex biogenesis (GO_BP, FDR 1.6e-08, 30 genes); Processing of Capped Intron-Containing Pre-mRNA (Reactome, FDR 1.9e-07, 21 genes); regulation of RNA splicing (GO_BP, FDR 8.5e-07, 18 genes)."
+  },
+  {
+   "t": "p",
+   "text": "Module M2 (236 genes: 7 genomic, 229 transcriptomic; 874 edges; hubs: UBC, UBB, UBE2D3, TNFAIP3, NOTCH3). Enriched in DNA Repair (Reactome, FDR 8.4e-11, 28 genes); Signaling by NOTCH (Reactome, FDR 3.6e-09, 20 genes); Cellular Senescence (Reactome, FDR 4.9e-09, 18 genes)."
+  },
+  {
+   "t": "p",
+   "text": "Module M3 (222 genes: 4 genomic, 218 transcriptomic; 833 edges; hubs: FGFR3, EPHA2, ERBB2, RHOB, ERBB3). Enriched in cell surface receptor protein tyrosine kinase signaling pathway (GO_BP, FDR 4.7e-30, 47 genes); RHO GTPase cycle (Reactome, FDR 1.5e-23, 45 genes); Constitutive Signaling by Aberrant PI3K in Cancer (Reactome, FDR 9.4e-12, 16 genes)."
+  },
+  {
+   "t": "p",
+   "text": "Module M4 (191 genes: 4 genomic, 187 transcriptomic; 545 edges; hubs: SFN, MCL1, CDKN1A, MAP2K3, MYC). Enriched in Nuclear Events (kinase and transcription factor activation) (Reactome, FDR 1.2e-23, 21 genes); Phosphorylated BMAL1:CLOCK (ARNTL:CLOCK) activates expression of core clock genes (Reactome, FDR 9.7e-11, 9 genes); circadian rhythm (GO_BP, FDR 1.8e-09, 16 genes)."
+  },
+  {
+   "t": "p",
+   "text": "Module M5 (127 genes: 3 genomic, 124 transcriptomic; 154 edges; hubs: VAPB, DDX39A, AGO2). Enriched in phospholipid transport (GO_BP, FDR 2.8e-03, 7 genes); neurotransmitter secretion (GO_BP, FDR 2.8e-03, 6 genes); Acetylcholine Neurotransmitter Release Cycle (Reactome, FDR 3.2e-03, 3 genes)."
+  },
+  {
+   "t": "p",
+   "text": "Module M6 (120 genes: 1 genomic, 119 transcriptomic; 418 edges; hubs: GNA13, GNAI1, GNG4). Enriched in GPCR ligand binding (Reactome, FDR 2.5e-30, 44 genes); G alpha (i) signalling events (Reactome, FDR 2.9e-21, 31 genes); adenylate cyclase-modulating G protein-coupled receptor signaling pathway (GO_BP, FDR 3.4e-20, 27 genes)."
+  },
+  {
+   "t": "p",
+   "text": "Module M7 (113 genes: 2 genomic, 111 transcriptomic; 339 edges; hubs: HSP90AA1, HSPA5, HSP90AB1, DNAJB1, HSP90B1). Enriched in protein folding (GO_BP, FDR 1.1e-20, 24 genes); protein refolding (GO_BP, FDR 2.6e-16, 11 genes); HSF1-dependent transactivation (Reactome, FDR 9.4e-14, 11 genes)."
+  },
+  {
+   "t": "p",
+   "text": "Module M8 (105 genes: 3 genomic, 102 transcriptomic; 217 edges; hubs: none). Enriched in primary alcohol metabolic process (GO_BP, FDR 8.4e-15, 15 genes); monocarboxylic acid metabolic process (GO_BP, FDR 1.1e-14, 24 genes); Biological oxidations (Reactome, FDR 9.3e-13, 18 genes)."
+  },
+  {
+   "t": "h2",
+   "text": "Alternative designs that were evaluated"
+  },
+  {
+   "t": "p",
+   "text": "In the first alternative design, 965 genes changed in the same direction in both GSE151631 and GSE77938 with FDR < 0.05 and |log2FC| > 0.5 in both (341 higher and 624 lower in keratoconus). Its network (STRING v12.5 without text mining) had 41 hubs by the rule above. GSE112155 was uncorrelated with the other two datasets: the Spearman correlation of log2FC over 12,199 protein-coding genes tested in all three was 0.04 with GSE151631 and 0.01 with GSE77938, compared with 0.27 between GSE151631 and GSE77938. Of the transcriptomic hubs of this design, 65.6 % changed in the same direction in GSE112155 (binomial P = 0.11), and for all 820 shared genes the proportion was 52.1 %, the same as for other genes (51.9 %). GSE112155 differs from the other datasets in tissue (epithelium instead of whole cornea), controls (myopia patients) and sex of the patients (all male), and it was therefore not used for validation."
+  },
+  {
+   "t": "h2",
+   "text": "Limitations"
+  },
+  {
+   "t": "p",
+   "text": "The following limitations are specific to this analysis. First, the transcriptomic layer comes from a single discovery dataset with seven controls, in which disease is confounded with age and ancestry, and whose layer partly depends on a few control donors (DN5487 in particular); the independent validation in GSE77938 supports the direction of change but GSE77938 has no donor metadata and its non-keratoconus corneas are not described as healthy, and agreement of two datasets cannot exclude biases that both share, such as differences in how keratoconus and control corneas were obtained and handled. Many of the layer genes are immediate-early, stress-response and inflammatory genes that respond quickly to tissue handling, so a contribution of procurement to the signature cannot be excluded. Second, the hubs include many highly connected, widely studied proteins (for example ubiquitin, actin and heat-shock proteins) because STRING networks are denser for well-studied genes; hub status and module enrichment are descriptive, and no gene is proposed here as a biomarker or drug target. Third, the third dataset (GSE112155) did not show a shared signal and was not used. Fourth, GWAS genes are those mapped by the GWAS Catalog, without cornea-specific eQTL or chromatin data, so the assignment of a locus to a gene is not established. Fifth, the two ClinVar genes were selected by the variant-level classification (pathogenic or likely pathogenic, at least one star); the conditions listed for these records were RET-related disorders and osteogenesis imperfecta, respectively, and not keratoconus-specific assertions, RET p.Cys611Tyr is also a well-known variant of multiple endocrine neoplasia type 2 and medullary thyroid carcinoma, so its ClinVar record may reflect a syndromic rather than an isolated keratoconus phenotype and RET (a genomic hub) should be interpreted with this in mind; WNT1 was not expressed at a testable level in the cornea datasets. The genomic and transcriptomic layers overlap only as much as expected by chance and are connected through known and predicted functional associations."
+  }
+ ],
+ "cap1": "Figure 1. Study workflow. The genomic layer (GWAS Catalog and ClinVar) and the transcriptomic layer (genes with FDR < 0.05 and |log2FC| > 1 in the discovery dataset GSE151631) were combined in a STRING v12.5 network without text mining, analysed for hubs and modules, and annotated by over-representation analysis; the direction of change of the hubs was validated in GSE77938.",
+ "cap2": "Figure 2. Corneal transcriptomes and validation. (a, b) Principal component analysis of variance-stabilised counts (500 most variable genes) of GSE151631 (a; marker shape = ancestry) and GSE77938 (b; marker shape = sequencing batch); circles mark quality-flagged samples, which were kept. (c) log2 fold change (keratoconus versus control) in the discovery (GSE151631) and validation (GSE77938) datasets for protein-coding genes tested in both; green: 2,582 genes of the transcriptomic layer (FDR < 0.05, |log2FC| > 1 in GSE151631); black rings: hubs of the layer. (d) Proportion of genes with the same direction of change in GSE77938 as in GSE151631, among the genes tested in GSE77938 (n shown per bar; e.g. 223 of the 232 genes in the top 10 % by degree); the dashed line marks 50 %.",
+ "cap3": "Figure 3. Integrated keratoconus network (STRING v12.5, text mining excluded, combined score ≥ 0.40; 2,227 connected genes, 11,792 edges). Genes are grouped by Louvain module. (a) Colour: layer (genomic or transcriptomic); (b) colour: the eight largest modules, rings mark genomic genes. Node size: degree; black rings: hubs (top 10 % in degree, closeness and betweenness); labelled: genomic hubs and the top hub of each large module.",
+ "cap4": "Figure 4. Over-representation analysis. (a) Top Reactome (circles) and GO Biological Process (squares) groups of the genomic and the transcriptomic layer. (b) Top groups of the eight largest network modules. Dot size: number of query genes in the term; x axis: −log10 FDR (Benjamini–Hochberg).",
+ "supp": [
+  [
+   "S1",
+   "Gene entities of the genomic layer with HGNC symbol, gene class, source, associations, studies, lead variants and loci."
+  ],
+  [
+   "S2",
+   "GWAS Catalog associations (P < 5E-8) with variant, position, mapped genes, study and locus."
+  ],
+  [
+   "S3",
+   "GWAS studies (accession, PubMed ID, first author, year, discovery and replication samples and ancestry)."
+  ],
+  [
+   "S4",
+   "ClinVar records selected for the genomic layer (pathogenic or likely pathogenic, ≥ 1 review star)."
+  ],
+  [
+   "S5",
+   "Protein-coding genomic genes in the cornea datasets (log2FC, FDR)."
+  ],
+  [
+   "S6",
+   "Sample metadata of GSE151631."
+  ],
+  [
+   "S7",
+   "Sample table of GSE77938 (GEO accession, disease state, batch)."
+  ],
+  [
+   "S8",
+   "Sample quality control of GSE151631 (distance z-scores, library sizes, flags)."
+  ],
+  [
+   "S9",
+   "Sample quality control of GSE77938."
+  ],
+  [
+   "S10",
+   "Number of transcriptomic-layer genes (total, higher, lower in keratoconus) and their direction in GSE77938 at each |log2FC| threshold."
+  ],
+  [
+   "S11",
+   "The 2,582 genes of the transcriptomic layer with effect sizes, FDRs, validation results and robustness flags."
+  ],
+  [
+   "S12",
+   "Re-analyses of GSE151631 and number of layer genes confirmed in each."
+  ],
+  [
+   "S13",
+   "Leave-one-sample-out analysis of GSE151631."
+  ],
+  [
+   "S14",
+   "Network nodes (primary network): layer, degree, betweenness, closeness, top-10 % flags, hub status, module and validation."
+  ],
+  [
+   "S15",
+   "STRING v12.5 edges (all-channel score ≥ 0.40): channel scores, all-channel score and score recomputed without text mining."
+  ],
+  [
+   "S16",
+   "Ten highest nodes by degree, betweenness and closeness."
+  ],
+  [
+   "S17",
+   "All hub genes with centrality measures, partners and validation in GSE77938."
+  ],
+  [
+   "S18",
+   "Validation of the layer and of the hubs in GSE77938 (direction of change)."
+  ],
+  [
+   "S19",
+   "Network summary statistics (scores 0.40 and 0.70)."
+  ],
+  [
+   "S20",
+   "Network nodes of the stricter network (score ≥ 0.70)."
+  ],
+  [
+   "S21",
+   "Enrichment summary per query and library."
+  ],
+  [
+   "S22",
+   "Significant enrichment results (collapsed groups) for every query."
+  ],
+  [
+   "S23",
+   "Analysis settings and database versions."
+  ],
+  [
+   "S24",
+   "All protein-coding genes tested in GSE151631 with their results in GSE77938."
+  ],
+  [
+   "S25",
+   "DESeq2 results of all genes tested in GSE151631."
+  ],
+  [
+   "S26",
+   "DESeq2 results of all genes tested in GSE77938."
+  ],
+  [
+   "S27",
+   "Samples of GSE112155 (evaluated, not used for validation)."
+  ],
+  [
+   "S28",
+   "Spearman correlation of log2FC between the three datasets."
+  ],
+  [
+   "S29",
+   "Validation of the alternative design (genes shared by GSE151631 and GSE77938) in GSE112155."
+  ]
+ ],
+ "t1": [
+  [
+   "Role",
+   "Discovery",
+   "Validation"
+  ],
+  [
+   "Tissue; platform",
+   "Whole cornea; Illumina HiSeq 2500, stranded total RNA",
+   "Cornea; Illumina RNA-seq, two sequencing batches (discovery, replication)"
+  ],
+  [
+   "Keratoconus / control, n",
+   "19 / 7 (healthy donor corneas)",
+   "25 / 25 (non-keratoconus corneas)"
+  ],
+  [
+   "Batches (KC / control)",
+   "—",
+   "discovery: 8 / 8; replication: 17 / 17"
+  ],
+  [
+   "Age, years, mean ± SD (KC; control)",
+   "30.5 ± 12.7; 57.4 ± 15.9 (Wilcoxon P = 0.0042)",
+   "not deposited"
+  ],
+  [
+   "Age, years, median (range) (KC; control)",
+   "27 (17–69); 64 (25–75)",
+   "not deposited"
+  ],
+  [
+   "Sex, male / female (KC; control)",
+   "10 / 9; 3 / 4 (Fisher P = 1.00)",
+   "not deposited"
+  ],
+  [
+   "Ancestry (KC; control)",
+   "African American: 6; 4; European American: 0; 3; Middle Eastern: 12; 0 (Fisher P = 0.0007)",
+   "not deposited"
+  ],
+  [
+   "Model",
+   "~ sex + age (per 10 y) + group",
+   "~ batch + group"
+  ],
+  [
+   "Genes tested (unique protein-coding symbols)",
+   "16,267 (14,361)",
+   "24,492 (15,287)"
+  ],
+  [
+   "Genes at FDR < 0.05 (protein-coding)",
+   "5,981 (5,418)",
+   "12,080 (8,539)"
+  ],
+  [
+   "QC-flagged samples (kept)",
+   "LE4C, DN5487, DN5511, KC406",
+   "KR_15, KR_18, KR_19, KR_21, KR_24, KR_26"
+  ]
+ ],
+ "t1h": [
+  "Characteristic",
+  "GSE151631 (discovery)",
+  "GSE77938 (validation)"
+ ],
+ "t2": [
+  [
+   "1",
+   "AGO2",
+   "transcriptomic",
+   "269",
+   "0.105",
+   "0.361",
+   "M5",
+   "down",
+   "-3.21",
+   "-0.16",
+   "yes"
+  ],
+  [
+   "2",
+   "UBC",
+   "transcriptomic",
+   "228",
+   "0.045",
+   "0.363",
+   "M2",
+   "down",
+   "-2.13",
+   "-0.22",
+   "yes"
+  ],
+  [
+   "3",
+   "UBB",
+   "transcriptomic",
+   "193",
+   "0.026",
+   "0.347",
+   "M2",
+   "down",
+   "-1.42",
+   "-0.08",
+   "yes"
+  ],
+  [
+   "4",
+   "UBE2H",
+   "transcriptomic",
+   "177",
+   "0.046",
+   "0.353",
+   "M1",
+   "down",
+   "-1.71",
+   "-0.34",
+   "yes"
+  ],
+  [
+   "5",
+   "DDX39A",
+   "transcriptomic",
+   "168",
+   "0.066",
+   "0.339",
+   "M5",
+   "down",
+   "-1.77",
+   "-0.47",
+   "yes"
+  ],
+  [
+   "6",
+   "BRD4",
+   "transcriptomic",
+   "161",
+   "0.027",
+   "0.339",
+   "M16",
+   "down",
+   "-1.13",
+   "-0.16",
+   "yes"
+  ],
+  [
+   "7",
+   "CIT",
+   "transcriptomic",
+   "147",
+   "0.030",
+   "0.329",
+   "M1",
+   "up",
+   "1.02",
+   "-0.10",
+   "no"
+  ],
+  [
+   "8",
+   "HSP90AA1",
+   "transcriptomic",
+   "126",
+   "0.022",
+   "0.349",
+   "M7",
+   "down",
+   "-1.56",
+   "0.02",
+   "no"
+  ],
+  [
+   "9",
+   "NR2C2",
+   "transcriptomic",
+   "125",
+   "0.020",
+   "0.330",
+   "M1",
+   "up",
+   "1.30",
+   "0.44",
+   "yes"
+  ],
+  [
+   "10",
+   "TIPARP",
+   "transcriptomic",
+   "120",
+   "0.022",
+   "0.328",
+   "M1",
+   "down",
+   "-3.44",
+   "-0.37",
+   "yes"
+  ],
+  [
+   "11",
+   "RELA",
+   "transcriptomic",
+   "119",
+   "0.016",
+   "0.328",
+   "M12",
+   "down",
+   "-1.52",
+   "-0.19",
+   "yes"
+  ],
+  [
+   "12",
+   "ACTB",
+   "transcriptomic",
+   "115",
+   "0.021",
+   "0.335",
+   "M1",
+   "down",
+   "-1.25",
+   "-0.91",
+   "yes"
+  ],
+  [
+   "13",
+   "PIK3R1",
+   "transcriptomic",
+   "108",
+   "0.017",
+   "0.321",
+   "M3",
+   "up",
+   "1.38",
+   "-0.47",
+   "no"
+  ],
+  [
+   "14",
+   "NPM1",
+   "transcriptomic",
+   "108",
+   "0.014",
+   "0.344",
+   "M1",
+   "down",
+   "-1.03",
+   "-0.48",
+   "yes"
+  ],
+  [
+   "15",
+   "HSP90AB1",
+   "transcriptomic",
+   "101",
+   "0.014",
+   "0.344",
+   "M7",
+   "down",
+   "-1.36",
+   "-0.12",
+   "yes"
+  ],
+  [
+   "16",
+   "HSPA5",
+   "transcriptomic",
+   "94",
+   "0.016",
+   "0.333",
+   "M7",
+   "down",
+   "-3.62",
+   "-0.61",
+   "yes"
+  ],
+  [
+   "17",
+   "HSPA1B",
+   "transcriptomic",
+   "89",
+   "0.013",
+   "0.336",
+   "M7",
+   "down",
+   "-2.24",
+   "0.15",
+   "no"
+  ],
+  [
+   "18",
+   "MYC",
+   "transcriptomic",
+   "89",
+   "0.011",
+   "0.328",
+   "M4",
+   "down",
+   "-2.39",
+   "-1.08",
+   "yes"
+  ],
+  [
+   "19",
+   "PPP2CA",
+   "transcriptomic",
+   "86",
+   "0.014",
+   "0.322",
+   "M2",
+   "down",
+   "-1.09",
+   "-0.09",
+   "yes"
+  ],
+  [
+   "20",
+   "H2BC21",
+   "transcriptomic",
+   "86",
+   "0.007",
+   "0.327",
+   "M2",
+   "down",
+   "-1.70",
+   "-0.36",
+   "yes"
+  ]
+ ],
+ "t2h": [
+  "Rank",
+  "Gene",
+  "Layer",
+  "Degree",
+  "Betw.",
+  "Clos.",
+  "Module",
+  "Direction in KC",
+  "log2FC A",
+  "log2FC B",
+  "Same direction in B"
+ ],
+ "t3": [
+  [
+   "M1",
+   "284",
+   "6",
+   "278",
+   "1166",
+   "TPT1, ACTB, ANXA1, EZR",
+   "ribonucleoprotein complex biogenesis (GO_BP, FDR 1.6e-08, 30 genes); Processing of Capped Intron-Containing Pre-mRNA (Reactome, FDR 1.9e-07, 21 genes)"
+  ],
+  [
+   "M2",
+   "236",
+   "7",
+   "229",
+   "874",
+   "UBC, UBB, UBE2D3, TNFAIP3",
+   "DNA Repair (Reactome, FDR 8.4e-11, 28 genes); Signaling by NOTCH (Reactome, FDR 3.6e-09, 20 genes)"
+  ],
+  [
+   "M3",
+   "222",
+   "4",
+   "218",
+   "833",
+   "FGFR3, EPHA2, ERBB2, RHOB",
+   "cell surface receptor protein tyrosine kinase signaling pathway (GO_BP, FDR 4.7e-30, 47 genes); RHO GTPase cycle (Reactome, FDR 1.5e-23, 45 genes)"
+  ],
+  [
+   "M4",
+   "191",
+   "4",
+   "187",
+   "545",
+   "SFN, MCL1, CDKN1A, MAP2K3",
+   "Nuclear Events (kinase and transcription factor activation) (Reactome, FDR 1.2e-23, 21 genes); Phosphorylated BMAL1:CLOCK (ARNTL:CLOCK) activates expression of core clock genes (Reactome, FDR 9.7e-11, 9 genes)"
+  ],
+  [
+   "M5",
+   "127",
+   "3",
+   "124",
+   "154",
+   "VAPB, DDX39A, AGO2",
+   "phospholipid transport (GO_BP, FDR 2.8e-03, 7 genes); neurotransmitter secretion (GO_BP, FDR 2.8e-03, 6 genes)"
+  ],
+  [
+   "M6",
+   "120",
+   "1",
+   "119",
+   "418",
+   "GNA13, GNAI1, GNG4",
+   "GPCR ligand binding (Reactome, FDR 2.5e-30, 44 genes); G alpha (i) signalling events (Reactome, FDR 2.9e-21, 31 genes)"
+  ],
+  [
+   "M7",
+   "113",
+   "2",
+   "111",
+   "339",
+   "HSP90AA1, HSPA5, HSP90AB1, DNAJB1",
+   "protein folding (GO_BP, FDR 1.1e-20, 24 genes); protein refolding (GO_BP, FDR 2.6e-16, 11 genes)"
+  ],
+  [
+   "M8",
+   "105",
+   "3",
+   "102",
+   "217",
+   "",
+   "primary alcohol metabolic process (GO_BP, FDR 8.4e-15, 15 genes); monocarboxylic acid metabolic process (GO_BP, FDR 1.1e-14, 24 genes)"
+  ]
+ ],
+ "t3h": [
+  "Module",
+  "Genes",
+  "Genomic",
+  "Transcr.",
+  "Edges",
+  "Hubs (first four)",
+  "Top enriched terms"
+ ]
+}

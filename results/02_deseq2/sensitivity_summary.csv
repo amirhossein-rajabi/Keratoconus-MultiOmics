@@ -1,0 +1,11 @@
+"dataset","analysis","n_KC","n_ctrl","confirmed_FDR05","confirmed_nominal_p05","same_direction","not_testable","n_shared"
+"A","primary (as selected)",19,7,103,103,103,0,103
+"A","no covariates",19,7,102,102,103,0,103
+"A","African American only",6,4,84,97,102,1,103
+"A","shared age range",12,6,102,102,102,1,103
+"A","QC-flagged removed",18,4,55,71,98,1,103
+"B","primary (as selected)",25,25,103,103,103,0,103
+"B","no batch term",25,25,103,103,103,0,103
+"B","discovery batch only",8,8,81,92,100,3,103
+"B","replication batch only",17,17,102,102,102,1,103
+"B","QC-flagged removed",25,19,102,102,103,0,103

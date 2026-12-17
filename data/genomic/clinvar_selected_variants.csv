@@ -1,0 +1,3 @@
+gene,hgvs,protein_change,clinical_significance,review_status,review_stars,source_note
+RET,NM_020975.6:c.1832G>A,p.Cys611Tyr,Pathogenic,"reviewed by expert panel / multiple submitters, no conflicts",2,ClinVar record screened by the authors (selection rule: pathogenic or likely pathogenic with >=1 review star)
+WNT1,NM_005430.4:c.1063G>T,p.Val355Phe,Likely pathogenic,"criteria provided, single submitter",1,ClinVar record screened by the authors (selection rule: pathogenic or likely pathogenic with >=1 review star)

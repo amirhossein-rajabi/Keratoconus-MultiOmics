@@ -1,0 +1,57 @@
+             n_KC            n_ctrl       age_KC_mean         age_KC_sd 
+          19.0000            7.0000           30.5263           12.7033 
+    age_KC_median        age_KC_min        age_KC_max     age_ctrl_mean 
+          27.0000           17.0000           69.0000           57.4286 
+      age_ctrl_sd   age_ctrl_median      age_ctrl_min      age_ctrl_max 
+          15.9150           64.0000           25.0000           75.0000 
+   age_wilcoxon_p       age_ttest_p           male_KC         female_KC 
+           0.0042            0.0030           10.0000            9.0000 
+        male_ctrl       female_ctrl      sex_fisher_p ancestry_fisher_p 
+           3.0000            4.0000            1.0000            0.0007 
+  age_overlap_low  age_overlap_high 
+          25.0000           69.0000 
+      
+       African American European American Middle Eastern
+  CTRL                4                 3              0
+  KC                  6                 0             12
+
+[A] GSE151631: KC 19, controls 7; count-matrix rows 26360
+[A] genes tested: 16267 | coefficients: Intercept, sex_M_vs_F, age10, group_KC_vs_CTRL 
+[A] QC-flagged samples (kept in the primary analysis): LE4C, DN5487, DN5511, KC406 
+[A] FDR<0.05: 5981 (up 3051 / down 2930); protein-coding 5418
+
+[B] GSE77938: KC 25, non-KC 25; batches: discovery 16, replication 34; Ensembl rows 60387
+             
+              CTRL KC
+  discovery      8  8
+  replication   17 17
+[B] genes tested: 24492 | coefficients: Intercept, batch_replication_vs_discovery, group_KC_vs_CTRL 
+[B] QC-flagged samples (kept in the primary analysis): KR_15, KR_18, KR_19, KR_21, KR_24, KR_26 
+[B] FDR<0.05: 12080 (up 5907 / down 6173); protein-coding 8539
+
+[shared] protein-coding genes tested: A 14361, B 15287, both 14021
+[shared] same direction and FDR<0.05 in both, no effect-size cutoff: 2248 (up 1115 / down 1133); opposite direction among FDR<0.05 in both: 734
+ cutoff_abs_log2FC fold_change    n   up down
+               0.0    1.000000 2248 1115 1133
+               0.5    1.414214  965  341  624
+               1.0    2.000000  340   64  276
+               1.5    2.828427  171    9  162
+               2.0    4.000000   98    2   96
+[shared] selected common cutoff |log2FC| > 1.95 (3.86-fold): 103 genes
+[shared] genes 103 | up 3 / down 100 | |log2FC| A 1.96-8.86, B 1.96-6.43 | baseMean A median 170 (min 8.4), B median 275 (min 21.6)
+[shared] correlation of log2FC between datasets, all genes tested in both: r = 0.084 , rho = 0.229 | shared genes: r = 0.684 
+
+Sensitivity analyses on the shared set
+A        primary (as selected)        KC 19 / ctrl  7: FDR<0.05 and same direction 103 of 103 | nominal p<0.05 103 | same direction 103 | not testable 0
+A        no covariates                KC 19 / ctrl  7: FDR<0.05 and same direction 102 of 103 | nominal p<0.05 102 | same direction 103 | not testable 0
+A        African American only        KC  6 / ctrl  4: FDR<0.05 and same direction  84 of 103 | nominal p<0.05  97 | same direction 102 | not testable 1
+A        shared age range             KC 12 / ctrl  6: FDR<0.05 and same direction 102 of 103 | nominal p<0.05 102 | same direction 102 | not testable 1
+A        QC-flagged removed           KC 18 / ctrl  4: FDR<0.05 and same direction  55 of 103 | nominal p<0.05  71 | same direction  98 | not testable 1
+B        primary (as selected)        KC 25 / ctrl 25: FDR<0.05 and same direction 103 of 103 | nominal p<0.05 103 | same direction 103 | not testable 0
+B        no batch term                KC 25 / ctrl 25: FDR<0.05 and same direction 103 of 103 | nominal p<0.05 103 | same direction 103 | not testable 0
+B        discovery batch only         KC  8 / ctrl  8: FDR<0.05 and same direction  81 of 103 | nominal p<0.05  92 | same direction 100 | not testable 3
+B        replication batch only       KC 17 / ctrl 17: FDR<0.05 and same direction 102 of 103 | nominal p<0.05 102 | same direction 102 | not testable 1
+B        QC-flagged removed           KC 25 / ctrl 19: FDR<0.05 and same direction 102 of 103 | nominal p<0.05 102 | same direction 103 | not testable 0
+A leave-one-sample-out (26 refits): genes confirmed (FDR<0.05, same direction) in all 26 refits: 55 of 103; in >= 90% of refits: 89; per-refit range 57-103 genes
+shared genes confirmed in all 8 sensitivity analyses and all leave-one-out refits (FDR<0.05, same direction): 31 of 103
+CUT= 1.95 

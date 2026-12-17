@@ -1,0 +1,6 @@
+data/reference/*.txt
+data/reference/*.gz
+data/reference/*.obo
+__pycache__/
+*.pyc
+.Rhistory

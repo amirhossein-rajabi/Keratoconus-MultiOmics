@@ -1,0 +1,7 @@
+,n_tested_in_C,n_concordant,pct,binom_p,n_concordant_nominal_p05
+transcriptomic hubs,131.0,107.0,81.7,1.0474024386382976e-13,76.0
+all hubs (incl. genomic-only),136.0,109.0,80.1,7.048816900472416e-13,77.0
+"hubs, alt. model",131.0,107.0,81.7,1.0474024386382976e-13,76.0
+top10% by degree only (transcriptomic),223.0,169.0,75.8,5.485356069087838e-15,123.0
+all shared DEGs,2490.0,1743.0,70.0,6.381374163453244e-91,1264.0
+all other tested genes (baseline),11531.0,6646.0,57.6,1.3315530105996694e-60,4115.0

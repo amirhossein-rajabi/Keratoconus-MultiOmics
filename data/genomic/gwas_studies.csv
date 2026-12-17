@@ -1,0 +1,6 @@
+study_accession,pmid,first_author,year,journal,reported_trait,discovery_sample,replication_sample,discovery_ancestry
+GCST001261,21979947,Li,2012,Hum Mol Genet,Corneal structure (keratoconus case-control GWAS),"222 cases, 3,324 controls","304 cases, 518 controls; 146 cases and 161 controls from 70 families",European (US)
+GCST009677,31855235,McComish,2020,JAMA Ophthalmol,Keratoconus,"522 cases, 655 controls","818 cases, 3,858 controls",European (Australia)
+GCST90013442,33649486,Hardcastle,2021,Commun Biol,Keratoconus,"2,116 cases, 24,626 controls","1,389 European, 759 South Asian and 405 African-ancestry cases (79,727 / 8,009 / 4,185 controls)",European (UK) with multi-ethnic replication
+GCST90837424,38767907,Xu,2024,Invest Ophthalmol Vis Sci,Keratoconus,"853 cases, 6,248 controls",not applicable,East Asian (China)
+GCST90480060,39024449,Verma,2024,Science,Keratoconus (PheCode 364.41),"367 African American and 573 European-ancestry cases (121,509 / 450,622 controls)",not applicable,African American and European (US Million Veteran Program)

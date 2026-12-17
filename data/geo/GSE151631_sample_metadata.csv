@@ -1,0 +1,27 @@
+gsm,title,source,disease,age,sex,ancestry,atopy/allergy,disease severity,colname,group
+GSM4587111,Control 1,Cornea,healthy control,64,F,European American,,,LE2C,CTRL
+GSM4587112,Control 2,Cornea,healthy control,58,M,European American,,,LE4C,CTRL
+GSM4587113,Control 3,Cornea,healthy control,64,F,European American,,,LE6C,CTRL
+GSM4587114,Control 4,Cornea,healthy control,25,F,African American,,,DN5487,CTRL
+GSM4587115,Control 5,Cornea,healthy control,52,M,African American,,,DN5511,CTRL
+GSM4587116,Control 6,Cornea,healthy control,64,F,African American,,,DN76411,CTRL
+GSM4587117,Control 7,Cornea,healthy control,75,M,African American,,,DN76507,CTRL
+GSM4587118,Keratoconus patient 1,Cornea,Keratoconus,24,M,Unknown,Absent,Severe,KC276,KC
+GSM4587119,Keratoconus patient 2,Cornea,Keratoconus,29,F,African American,Absent,Severe,KC366,KC
+GSM4587120,Keratoconus patient 3,Cornea,Keratoconus,46,F,African American,Absent,Severe,KC369,KC
+GSM4587121,Keratoconus patient 4,Cornea,Keratoconus,20,M,African American,"Eczema, hay fever, allergies",Severe,KC388,KC
+GSM4587122,Keratoconus patient 5,Cornea,Keratoconus,17,M,African American,Absent,Severe,KC395,KC
+GSM4587123,Keratoconus patient 6,Cornea,Keratoconus,69,M,African American,Asthma,Severe,KC400,KC
+GSM4587124,Keratoconus patient 7,Cornea,Keratoconus,48,F,African American,Absent,Severe,KC406,KC
+GSM4587125,Keratoconus patient 8,Cornea,Keratoconus,20,M,Middle Eastern,Absent,Severe,KJ04,KC
+GSM4587126,Keratoconus patient 9,Cornea,Keratoconus,21,M,Middle Eastern,Vernal keratoconjuctivitis,Severe,KJ05,KC
+GSM4587127,Keratoconus patient 10,Cornea,Keratoconus,33,F,Middle Eastern,Absent,Severe,KJ06,KC
+GSM4587128,Keratoconus patient 11,Cornea,Keratoconus,27,F,Middle Eastern,Seasonal allergic conjunctivitis,Severe,KJ09,KC
+GSM4587129,Keratoconus patient 12,Cornea,Keratoconus,23,M,Middle Eastern,Absent,Severe,KJ10,KC
+GSM4587130,Keratoconus patient 13,Cornea,Keratoconus,18,F,Middle Eastern,Vernal keratoconjuctivitis,Severe,KJ11,KC
+GSM4587131,Keratoconus patient 14,Cornea,Keratoconus,25,M,Middle Eastern,Vernal keratoconjuctivitis,Severe,KJ12,KC
+GSM4587132,Keratoconus patient 15,Cornea,Keratoconus,27,F,Middle Eastern,Absent,Severe,KJ13,KC
+GSM4587133,Keratoconus patient 16,Cornea,Keratoconus,29,M,Middle Eastern,Absent,Severe,KJ14,KC
+GSM4587134,Keratoconus patient 17,Cornea,Keratoconus,36,F,Middle Eastern,Absent,Severe,KJ17,KC
+GSM4587135,Keratoconus patient 18,Cornea,Keratoconus,36,M,Middle Eastern,Absent,Severe,KJ22,KC
+GSM4587136,Keratoconus patient 19,Cornea,Keratoconus,32,F,Middle Eastern,Absent,Severe,KJ25,KC
